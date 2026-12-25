@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Español. Las explicaciones de cada texto están en ../values/strings.xml (en inglés) -->
+<resources>
+    <string name="language">es</string>
+    <string name="list_separator">", "</string>
+
+    <!-- Buttons and short words used everywhere -->
+    <string name="ok">Aceptar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="close">Cerrar</string>
+    <string name="yes">Sí</string>
+    <string name="no">No</string>
+    <string name="save">Guardar</string>
+    <string name="add">Añadir</string>
+    <string name="delete">Eliminar</string>
+    <string name="done">Listo</string>
+    <string name="open_settings">Abrir ajustes</string>
+    <string name="stopped">Detenido</string>
+    <string name="try_again">Inténtalo de nuevo</string>
+
+    <!-- The list of games -->
+    <string name="looking_for_games">Buscando juegos…</string>
+    <string name="checking_sizes">Comprobando el tamaño de los juegos…</string>
+    <string name="no_games">Todavía no hay juegos. Toca “Añadir un juego” y elige el archivo ZIP, 7z o RAR de un juego que hayas descargado.\n\nPara traer todo desde otro dispositivo, usa “⋮” → “Transferir datos”.</string>
+    <string name="no_untagged_games">No hay juegos sin etiquetas</string>
+    <string name="no_tagged_games">No hay juegos con la etiqueta “%1$s”</string>
+    <string name="list_hint">Toca para jugar. Mantén pulsado para ver el readme, las etiquetas y las partidas guardadas, o para eliminar.</string>
+    <string name="add_game">Añadir un juego (ZIP, 7z, RAR)</string>
+    <string name="please_wait">Espera…</string>
+    <string name="stopping">Deteniendo…</string>
+    <string name="working">%1$s…</string>
+    <string name="working_percent">%1$s (%2$d%%)</string>
+    <string name="busy">%1$s…\nInténtalo de nuevo cuando termine</string>
+    <string name="sort_by">Ordenar por</string>
+    <string name="sort_name">Nombre</string>
+    <string name="sort_newest">Añadidos recientemente</string>
+    <string name="sort_oldest">Añadidos hace más tiempo</string>
+    <string name="sort_played">Jugados recientemente</string>
+    <string name="sort_largest">De mayor a menor tamaño</string>
+    <string name="sort_smallest">De menor a mayor tamaño</string>
+    <string name="tag_all">Etiqueta: todas</string>
+    <string name="tag_none">Etiqueta: ninguna</string>
+    <string name="tag_is">Etiqueta: %1$s</string>
+    <string name="show_games">Mostrar</string>
+    <string name="show_games_no_tags">Mostrar (mantén pulsado un juego para ponerle etiquetas)</string>
+    <string name="all_games">Todos los juegos</string>
+    <string name="games_without_tags">Juegos sin etiquetas</string>
+    <string name="games_with_tag">Etiqueta “%1$s”</string>
+    <string name="added_on">Añadido: %1$s</string>
+    <string name="last_played">Última partida: %1$s</string>
+    <string name="not_played">Sin jugar todavía</string>
+    <string name="tags_are">Etiquetas: %1$s</string>
+    <string name="more_options">Más opciones</string>
+    <string name="controllers">Mandos</string>
+    <string name="transfer">Transferir datos</string>
+    <string name="app_language">Idioma (Language)</string>
+    <string name="about">Acerca de esta aplicación</string>
+
+    <!-- What was found in a game's folder -->
+    <string name="no_exe">No contiene ningún archivo exe</string>
+    <string name="no_playable_game">No se encontró ningún juego que esta aplicación pueda ejecutar</string>
+    <string name="packed_exe">Exe autoextraíble. Toca para descomprimirlo</string>
+    <string name="unplayable_cpu">Está hecho con el YYC de GameMaker para otro tipo de procesador, así que no se puede jugar</string>
+    <string name="unplayable_new">Está hecho con GameMaker Studio 2 o posterior, así que todavía no se puede jugar</string>
+    <string name="unplayable_old">Está hecho con una versión antigua de GameMaker: Studio, así que todavía no se puede jugar</string>
+    <string name="no_game_here">En esta carpeta no se encontró ningún juego que esta aplicación pueda ejecutar. Puede que esté hecho de una forma que todavía no es compatible.</string>
+
+    <!-- The menu of a game, its readme and its tags -->
+    <string name="read_readme">Leer el readme</string>
+    <string name="set_tags">Poner etiquetas</string>
+    <string name="saves">Partidas guardadas</string>
+    <string name="bug_reports">Informes de errores (%1$d)</string>
+    <string name="no_readme">No hay readme</string>
+    <string name="cant_read_readme">No se pudo leer el readme: %1$s</string>
+    <string name="new_tag">Nueva etiqueta</string>
+    <string name="no_tags_yet">Todavía no hay etiquetas. Puedes crear una con “Nueva etiqueta”.\n\nEjemplos: terminado, jugando, difícil</string>
+    <string name="tag_example">Ejemplo: terminado</string>
+    <string name="delete_game">¿Eliminar “%1$s”?\nTambién se perderán sus partidas guardadas.</string>
+    <string name="delete_game_and_reports">¿Eliminar “%1$s”?\nTambién se perderán sus partidas guardadas y sus informes de errores (%2$d).</string>
+    <string name="cant_delete">No se pudo eliminar</string>
+
+    <!-- Adding and unpacking games -->
+    <string name="adding">Añadiendo: %1$s</string>
+    <string name="stop_adding">Dejar de añadir</string>
+    <string name="stopped_adding">Se dejó de añadir el juego</string>
+    <string name="added">Añadido: %1$s</string>
+    <string name="cant_add">No se pudo añadir: %1$s</string>
+    <string name="unpack">Descomprimir</string>
+    <string name="unpack_message">“%1$s” es un exe autoextraíble con los archivos de un juego. Hay que descomprimirlo antes de jugar (%2$s).\n\nLos archivos se guardarán en la carpeta “%3$s”, junto al exe.</string>
+    <string name="unpacking">Descomprimiendo: %1$s</string>
+    <string name="stop_unpacking">Dejar de descomprimir</string>
+    <string name="stopped_unpacking">Se dejó de descomprimir</string>
+    <string name="unpacked">Descomprimido</string>
+    <string name="unpacked_name">Descomprimido: %1$s</string>
+    <string name="unpacked_message">Los archivos están en la carpeta “%1$s”.\n\nEl exe original (%2$s, %3$s) ya no hace falta para jugar. ¿Quieres eliminarlo para liberar espacio?</string>
+    <string name="keep">Conservar</string>
+    <string name="cant_unpack">No se pudo descomprimir: %1$s</string>
+    <string name="cant_read_exe">No se pudo leer el contenido de este exe</string>
+
+    <!-- Why something failed -->
+    <string name="file_cut_off">El archivo está dañado o incompleto</string>
+    <string name="file_not_found">El archivo no existe o no se puede abrir</string>
+    <string name="cant_open">No se puede abrir el archivo</string>
+    <string name="cant_read">No se pudo leer: %1$s</string>
+    <string name="storage_full">No hay suficiente espacio libre</string>
+    <string name="space_needed">No hay suficiente espacio libre (faltan %1$s).</string>
+    <string name="no_memory">No hay suficiente memoria</string>
+    <string name="cant_make_folder">No se pudo crear la carpeta: %1$s</string>
+    <string name="cant_rename_folder">No se pudo cambiar el nombre de la carpeta</string>
+    <string name="cant_write">No se pudo escribir el archivo: %1$s</string>
+    <string name="not_an_archive">Está dañado o no es un archivo ZIP, 7z, RAR ni un exe autoextraíble</string>
+    <string name="has_password">Los archivos con contraseña no son compatibles</string>
+    <string name="in_parts">Los archivos divididos en varias partes no son compatibles</string>
+    <string name="unknown_compression">Este tipo de compresión no es compatible (%1$s)</string>
+    <string name="damaged">El archivo está dañado</string>
+    <string name="damaged_detail">El archivo está dañado (%1$s)</string>
+    <string name="empty_archive">Está vacío</string>
+
+    <!-- About this app -->
+    <string name="check_for_update">Buscar una versión nueva</string>
+    <string name="check_for_update_detail">Abre la página de descargas en el navegador. Puedes instalar una versión nueva encima de esta (tus juegos y partidas guardadas se conservan)</string>
+    <string name="source_code">Código fuente</string>
+    <string name="source_code_detail">Abre la página de esta aplicación en el navegador</string>
+    <string name="licences">Licencias</string>
+    <string name="licences_detail">El texto completo de las licencias de esta aplicación y de los componentes que usa</string>
+    <string name="about_text">Una aplicación para jugar en Android a juegos de Windows hechos con GameMaker 8, 8.2 y GameMaker: Studio 1.4. No incluye ningún juego: consigue los juegos que quieras en los sitios donde los publican sus autores.\n\nEs una aplicación no oficial, sin relación con los creadores de GameMaker. No se conecta a internet.\n\nEs software libre basado en OpenGMK, bajo la versión 2 de la Licencia Pública General de GNU. Cualquiera puede usarla, modificarla y compartirla, pero no tiene ninguna garantía.</string>
+    <string name="no_browser">No hay ningún navegador: %1$s</string>
+
+    <!-- Transferring data to another device -->
+    <string name="transfer_text">Reúne tus partidas guardadas, etiquetas, la disposición de los botones y demás en un solo archivo, que puedes llevar a otro dispositivo.</string>
+    <string name="export_saves">Exportar partidas y ajustes</string>
+    <string name="export_saves_detail">Crea un archivo pequeño, sin los juegos</string>
+    <string name="export_everything">Exportar también los juegos</string>
+    <string name="export_everything_detail">Lleva toda la lista a un dispositivo nuevo, tal como está</string>
+    <string name="import_file">Importar un archivo</string>
+    <string name="import_file_detail">Elige un archivo exportado con una de las dos opciones de arriba</string>
+    <string name="checking_export">Comprobando qué se puede exportar</string>
+    <string name="exporting">Exportando</string>
+    <string name="stop_exporting">Dejar de exportar</string>
+    <string name="exported">Exportado</string>
+    <string name="cant_export">No se pudo exportar</string>
+    <plurals name="export_everything_games">
+        <item quantity="one">%1$d juego (%2$s), sus partidas guardadas y ajustes como las etiquetas y el reloj se reunirán en un solo archivo.</item>
+        <item quantity="other">%1$d juegos (%2$s), sus partidas guardadas y ajustes como las etiquetas y el reloj se reunirán en un solo archivo.</item>
+    </plurals>
+    <string name="export_everything_notes">Tarda un poco. Deja la aplicación abierta hasta que termine.\n\nEsto es para pasar tus datos de un dispositivo tuyo a otro. Los juegos pertenecen a sus autores, así que no le des el archivo a nadie más.</string>
+    <plurals name="export_saves_games">
+        <item quantity="one">Exporta las partidas guardadas de %1$d juego (%2$s) y ajustes como las etiquetas y el reloj.</item>
+        <item quantity="other">Exporta las partidas guardadas de %1$d juegos (%2$s) y ajustes como las etiquetas y el reloj.</item>
+    </plurals>
+    <string name="export_settings_only">Ningún juego tiene partidas guardadas todavía. Solo se exportarán ajustes como las etiquetas y el reloj.</string>
+    <string name="export_saves_notes">El archivo no incluye los juegos. En el dispositivo nuevo, añade primero tus juegos y después importa este archivo.</string>
+    <string name="choose_place">Elegir dónde guardar</string>
+    <string name="file_of_everything">IWannaOpen juegos y partidas %1$s.zip</string>
+    <string name="file_of_saves">IWannaOpen partidas %1$s.zip</string>
+    <string name="file_of_game_saves">%1$s partidas %2$s.zip</string>
+
+    <!-- Importing what was exported -->
+    <string name="checking_file">Comprobando el archivo</string>
+    <string name="importing">Importando</string>
+    <string name="stop_importing">Dejar de importar</string>
+    <string name="imported">Importado</string>
+    <string name="cant_import">No se pudo importar</string>
+    <string name="not_our_file">Este archivo no se exportó con esta aplicación.\n\nPara añadir un juego, por ejemplo desde un ZIP, usa “Añadir un juego”.</string>
+    <string name="newer_version">Este archivo se exportó con una versión más nueva de la aplicación. Actualiza primero esta aplicación y después impórtalo.</string>
+    <string name="missing_end">Falta el final del archivo (%1$s). Vuelve a exportarlo.</string>
+    <string name="import_title">Importar datos</string>
+    <string name="import_button">Importar</string>
+    <string name="exported_on">Exportado: %1$s.</string>
+    <string name="import_new_games">■ Juegos que se añadirán: %1$d (%2$s)\n%3$s</string>
+    <string name="import_saves_for">■ Juegos que recibirán sus partidas: %1$d\n%2$s</string>
+    <string name="import_missing">■ Juegos que no están en este dispositivo (o tienen otra versión aquí): %1$d\n%2$s\nSi añades estos juegos y vuelves a importar este archivo, recibirán sus partidas. Si solo cambia la versión, mantén pulsado el juego y elige este archivo en “Partidas guardadas” → “Importar”.</string>
+    <string name="import_differing">■ Juegos con partidas distintas en este dispositivo y en el archivo: %1$d</string>
+    <string name="newer_in_file">Más recientes en el archivo: %1$s</string>
+    <string name="newer_here">Más recientes en este dispositivo: %1$s</string>
+    <string name="use_newer">Usar las más recientes</string>
+    <string name="use_file">Usar las del archivo</string>
+    <string name="use_here">Conservar las de este dispositivo</string>
+    <string name="import_nothing_new">Las partidas de este dispositivo son iguales que las del archivo.</string>
+    <string name="import_settings">Importar también el orden de la lista, el reloj, la disposición de botones para todos los juegos y las teclas del mando</string>
+    <string name="and_more">%1$s y %2$d más</string>
+    <plurals name="games_added">
+        <item quantity="one">Se añadió %1$d juego.</item>
+        <item quantity="other">Se añadieron %1$d juegos.</item>
+    </plurals>
+    <plurals name="saves_imported">
+        <item quantity="one">Se importaron las partidas de %1$d juego.</item>
+        <item quantity="other">Se importaron las partidas de %1$d juegos.</item>
+    </plurals>
+    <string name="saves_replaced">Las partidas reemplazadas (juegos: %1$d) se pueden recuperar: mantén pulsado el juego y elige “Partidas guardadas”.</string>
+    <string name="settings_imported">Se importaron las etiquetas y otros ajustes.</string>
+
+    <!-- The saves of one game -->
+    <string name="checking_saves">Comprobando las partidas</string>
+    <string name="cant_read_saves">No se pudieron leer las partidas</string>
+    <string name="saves_of">Partidas guardadas: %1$s</string>
+    <string name="no_saves">Este juego todavía no tiene partidas guardadas.</string>
+    <string name="save_files">Archivos: %1$d (%2$s)\nÚltimo guardado: %3$s</string>
+    <string name="registry_values">Valores en el registro: %1$d</string>
+    <string name="export_button">Exportar</string>
+    <string name="export_game_detail">Crea un archivo para importarlo en otro dispositivo o guardarlo como copia de seguridad</string>
+    <string name="import_game_detail">Elige un archivo exportado con esta aplicación, o archivos que el juego guardó en Windows (todos los que quieras)</string>
+    <string name="undo_import">Deshacer la importación</string>
+    <string name="undo_import_detail">Vuelve a las partidas anteriores a la importación (%1$s)</string>
+    <string name="undo_import_confirm">¿Volver a las partidas de “%1$s” anteriores a la importación (%2$s)?\n\nLas partidas actuales se conservan, así que esto también se puede deshacer.</string>
+    <string name="redo_import">Deshacer la vuelta atrás</string>
+    <string name="redo_import_detail">Recupera las partidas anteriores a la vuelta atrás (%1$s)</string>
+    <string name="redo_import_confirm">¿Recuperar las partidas de “%1$s” anteriores a la vuelta atrás (%2$s)?\n\nLas partidas actuales se conservan, así que esto también se puede deshacer.</string>
+    <string name="go_back">Volver atrás</string>
+    <string name="going_back">Recuperando las partidas anteriores</string>
+    <string name="went_back">Se recuperaron las partidas anteriores</string>
+    <string name="cant_go_back">No se pudo volver atrás</string>
+    <string name="cant_keep_saves">No se pudo hacer una copia de las partidas actuales</string>
+    <string name="cant_read_kept_saves">No se pudieron leer las partidas conservadas</string>
+    <string name="game_not_found">No se encontró el juego</string>
+    <string name="current_saves_kept">Las partidas actuales se conservan: puedes volver a ellas más tarde con “Deshacer la importación”.</string>
+    <string name="no_saves_in_file">En este archivo no hay partidas de “%1$s”.</string>
+    <string name="other_exe">Atención: las partidas de este archivo son de “%1$s”, que tiene un exe distinto. Puede ser otro juego u otra versión.</string>
+    <string name="saves_in_file">En el archivo: último guardado %1$s (archivos: %2$d)</string>
+    <string name="saves_in_file_exported">En el archivo: lo exportado el %1$s</string>
+    <string name="saves_here">En este dispositivo: último guardado %1$s</string>
+    <string name="import_saves_title">Importar partidas</string>
+    <string name="imported_saves">Se importaron las partidas</string>
+    <string name="loose_files">Estos archivos se pondrán en la carpeta de “%1$s”:</string>
+    <string name="loose_replaces">• %1$s (reemplaza el actual)</string>
+    <string name="loose_new">• %1$s (nuevo)</string>
+    <string name="loose_refused">Estos archivos no parecen partidas guardadas, así que se omitirán:\n%1$s\n(Si tus partidas están dentro de un ZIP o similar, descomprímelo primero.)</string>
+
+    <!-- Bug reports -->
+    <string name="reports_of">Informes de errores: %1$s</string>
+    <string name="report_of_error">(cuando se detuvo por un error)</string>
+    <string name="no_note">(sin nota)</string>
+    <string name="report_contents">Contiene imágenes, sonido, las teclas que pulsaste, tus partidas guardadas y más (%1$s). No sale de este dispositivo a menos que lo exportes.</string>
+    <string name="write_note">Escribir una nota</string>
+    <string name="note_hint">Qué iba mal</string>
+    <string name="note_of">Nota: %1$s</string>
+    <string name="cant_save_note">No se pudo guardar la nota</string>
+    <string name="delete_report">¿Eliminar el informe de errores (%1$s)?</string>
+    <string name="export_report">Exportar el informe de errores</string>
+    <string name="export_public">Exportar la versión pública</string>
+    <string name="export_public_detail">Para sitios que cualquiera puede ver, como un issue de GitHub. No incluye las imágenes, los sonidos ni los textos del juego. Incluye las teclas que pulsaste y lo que escribiste, tus partidas guardadas, tu nota y datos sobre la aplicación y el dispositivo</string>
+    <string name="export_full">Exportar el informe completo</string>
+    <string name="export_full_detail">Incluye también imágenes, sonido y los valores internos del juego. El arte y los sonidos de un juego pertenecen a su autor, así que entrégalo solo directamente a alguien y no lo pongas donde cualquiera pueda verlo</string>
+    <string name="open_report_page">Abrir la página de informes</string>
+    <string name="open_report_page_detail">Adjunta el archivo de la versión pública a la página que se abre en el navegador. Lo que haya en esa página es público</string>
+    <string name="exported_public">Se exportó la versión pública del informe</string>
+    <string name="exported_report">Se exportó el informe de errores</string>
+    <string name="cant_export_because">No se pudo exportar: %1$s</string>
+
+    <!-- While a game is played, and its menu -->
+    <string name="back_again">Vuelve atrás una vez más para abrir el menú</string>
+    <string name="paused">En pausa</string>
+    <string name="back_to_game">Volver al juego</string>
+    <string name="press_key">Pulsar una tecla</string>
+    <string name="edit_buttons">Editar los botones</string>
+    <string name="controller">Mando</string>
+    <string name="zoom">Zoom</string>
+    <string name="clock">Reloj</string>
+    <string name="save_report">Guardar un informe de errores</string>
+    <string name="quit_game">Salir del juego</string>
+    <string name="game_stopped">El juego se detuvo</string>
+    <string name="cant_run_game">No se pudo ejecutar el juego</string>
+    <string name="report_was_saved">Se guardó un informe de errores (mantén pulsado este juego en la lista para verlo).</string>
+    <string name="saving_report">Guardando un informe de errores…</string>
+    <string name="report_saved">Informe de errores guardado</string>
+    <string name="cant_save_report">No se pudo guardar el informe de errores: %1$s</string>
+    <string name="note_title">Una nota sobre qué iba mal</string>
+    <string name="note_example">Ejemplo: el jefe se ve raro</string>
+    <string name="note_saved">Nota guardada</string>
+    <string name="windows_abort">Anular</string>
+    <string name="windows_retry">Reintentar</string>
+    <string name="windows_ignore">Omitir</string>
+    <string name="windows_try_again">Intentar de nuevo</string>
+    <string name="windows_continue">Continuar</string>
+
+    <!-- Where the clock is -->
+    <string name="clock_hidden">No mostrar</string>
+    <string name="top_right">Arriba a la derecha</string>
+    <string name="top_left">Arriba a la izquierda</string>
+    <string name="top_centre">Arriba en el centro</string>
+    <string name="bottom_right">Abajo a la derecha</string>
+    <string name="bottom_left">Abajo a la izquierda</string>
+
+    <!-- Zooming into the game's picture -->
+    <string name="zoom_hint">Pellizca con dos dedos para ampliar, arrastra con uno para mover</string>
+    <string name="zoom_reset">Restablecer</string>
+    <string name="zoom_fill">Llenar la pantalla</string>
+
+    <!-- Editing the buttons on the screen -->
+    <string name="add_button">+ Añadir botón</string>
+    <string name="built_in_layout">Predeterminada</string>
+    <string name="for_all_games">Para: todos los juegos</string>
+    <string name="for_this_game">Para: este juego</string>
+    <string name="edit_hint_move">Arrastra para mover, pellizca para cambiar el tamaño</string>
+    <string name="edit_hint_tap">Toca para cambiar la tecla o quitar el botón</string>
+    <string name="key_for_new_button">Tecla del nuevo botón</string>
+    <string name="button_settings">Botón</string>
+    <string name="key_is">Tecla: %1$s (toca para cambiarla)</string>
+    <string name="size">Tamaño</string>
+    <string name="remove_button">Quitar este botón</string>
+    <string name="pick_key">Elige una tecla</string>
+    <string name="cant_save_layout">No se pudo guardar la disposición de los botones</string>
+
+    <!-- Lists of keys -->
+    <string name="keys_button">Teclas</string>
+    <string name="report_button">Error</string>
+    <string name="key_list">Lista de teclas</string>
+    <string name="bug_report">Informar de un error</string>
+    <string name="open_key_list">Abrir la lista de teclas</string>
+    <string name="keep_open">Dejar abierta</string>
+    <string name="key_pressed">Se pulsó %1$s</string>
+
+    <!-- Game controllers -->
+    <string name="pad_first_time">Lo que hace cada botón, y qué hacer si responden tarde, está en “Mando”, en el menú (vuelve atrás dos veces)</string>
+    <string name="pad_no_key">“%1$s” no tiene tecla (puedes elegirla en “Mando”, en el menú)</string>
+    <string name="pad_connected">Conectado: %1$s</string>
+    <string name="pad_not_connected">No hay ningún mando conectado. Conecta uno al teléfono por USB o Bluetooth.</string>
+    <string name="pad_how">Pulsa un botón y se iluminará su fila. Toca una fila para cambiar la tecla que envía.</string>
+    <string name="pad_reset">Restablecer teclas</string>
+    <string name="pad_key_for">Tecla para “%1$s”</string>
+    <string name="pad_no_key_short">Ninguna</string>
+    <string name="cant_save_keys">No se pudieron guardar las teclas</string>
+    <string name="key_shift">Shift (saltar)</string>
+    <string name="key_z">Z (disparar)</string>
+    <string name="key_r">R (reintentar)</string>
+    <string name="key_f2">F2 (pantalla de título)</string>
+    <string name="key_enter">Enter (confirmar)</string>
+    <string name="pad_arrow">Cruceta, stick izquierdo %1$s</string>
+    <string name="pad_left_stick">Pulsar el stick izquierdo</string>
+    <string name="pad_right_stick">Pulsar el stick derecho</string>
+    <string name="pad_button">Botón %1$d</string>
+    <string name="pad_capture">Captura</string>
+    <string name="pad_touchpad">Panel táctil</string>
+    <string name="pad_view">Vista</string>
+    <string name="pad_menu">Menú</string>
+    <string name="pad_name_and_place">%1$s (%2$s)</string>
+    <string name="pad_bottom">abajo</string>
+    <string name="pad_right">derecha</string>
+    <string name="pad_left">izquierda</string>
+    <string name="pad_top">arriba</string>
+
+    <!-- Controllers that are slow over Bluetooth -->
+    <string name="awake">Reducir el retraso de Bluetooth</string>
+    <string name="awake_text">Para ahorrar batería, Android deja descansar a menudo la conexión Bluetooth. Con algunos mandos descansa hasta medio segundo, y un botón pulsado mientras tanto llega tarde.\n\nCon esta opción, mientras juegas, la aplicación hace continuamente una pequeña consulta al mando para que la conexión no descanse. Gasta un poco más de batería en el teléfono y en el mando.\n\nA continuación, Android pedirá el permiso “Dispositivos cercanos”. Solo se usa para consultar al mando, nunca para buscar otros dispositivos ni para saber dónde estás.</string>
+    <string name="turn_on">Activar</string>
+    <string name="awake_needs_permission">No se puede activar sin el permiso “Dispositivos cercanos”. Puedes concederlo en los ajustes del teléfono, en “Permisos” de esta aplicación.</string>
+    <string name="awake_off">Actívalo si los botones responden tarde</string>
+    <string name="awake_no_permission">No funciona porque falta el permiso “Dispositivos cercanos”</string>
+    <string name="awake_working">Funcionando. Si a veces un botón sigue respondiendo tarde, toca aquí</string>
+    <string name="awake_trying">Consultando al mando…</string>
+    <string name="awake_failed">Este mando no responde a la consulta, así que no funciona con él</string>
+    <string name="awake_idle">Activado. Ahora no hay conectado ningún mando que lo necesite</string>
+    <string name="searches_title">Si a veces siguen respondiendo tarde</string>
+    <string name="searches_text">Mientras el teléfono busca auriculares y otros dispositivos cerca, las señales del mando tienen que esperar. La aplicación no puede evitarlo, pero si lo desactivas en los ajustes del teléfono, habrá todavía menos retraso.\n\nAjustes → tu perfil, arriba del todo → Todos los servicios → Dispositivos → desactiva “Buscar dispositivos cercanos”\n\nSi no lo encuentras, busca “cercanos” en los ajustes. Los nombres y los lugares pueden variar según el teléfono.\n\nAl desactivarlo, el teléfono ya no propondrá vincular auriculares nuevos y similares cuando estén cerca.</string>
+</resources>

@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Русский. Пояснения к строкам — в ../values/strings.xml (на английском) -->
+<resources>
+    <string name="language">ru</string>
+    <string name="list_separator">", "</string>
+
+    <!-- Buttons and short words used everywhere -->
+    <string name="ok">ОК</string>
+    <string name="cancel">Отмена</string>
+    <string name="close">Закрыть</string>
+    <string name="yes">Да</string>
+    <string name="no">Нет</string>
+    <string name="save">Сохранить</string>
+    <string name="add">Добавить</string>
+    <string name="delete">Удалить</string>
+    <string name="done">Готово</string>
+    <string name="open_settings">Открыть настройки</string>
+    <string name="stopped">Остановлено</string>
+    <string name="try_again">Попробуйте ещё раз</string>
+
+    <!-- The list of games -->
+    <string name="looking_for_games">Поиск игр…</string>
+    <string name="checking_sizes">Проверка размера игр…</string>
+    <string name="no_games">Игр пока нет. Нажмите «Добавить игру» и выберите файл ZIP, 7z или RAR со скачанной игрой.\n\nЧтобы перенести всё с другого устройства, откройте «⋮» → «Перенос данных».</string>
+    <string name="no_untagged_games">Нет игр без тегов</string>
+    <string name="no_tagged_games">Нет игр с тегом «%1$s»</string>
+    <string name="list_hint">Нажмите, чтобы играть. Удерживайте, чтобы открыть readme, теги и сохранения или удалить игру.</string>
+    <string name="add_game">Добавить игру (ZIP, 7z, RAR)</string>
+    <string name="please_wait">Подождите…</string>
+    <string name="stopping">Остановка…</string>
+    <string name="working">%1$s…</string>
+    <string name="working_percent">%1$s (%2$d%%)</string>
+    <string name="busy">%1$s…\nПопробуйте ещё раз, когда это закончится</string>
+    <string name="sort_by">Сортировка</string>
+    <string name="sort_name">По названию</string>
+    <string name="sort_newest">Сначала новые</string>
+    <string name="sort_oldest">Сначала старые</string>
+    <string name="sort_played">Недавно запущенные</string>
+    <string name="sort_largest">Сначала большие</string>
+    <string name="sort_smallest">Сначала маленькие</string>
+    <string name="tag_all">Тег: все</string>
+    <string name="tag_none">Тег: нет</string>
+    <string name="tag_is">Тег: %1$s</string>
+    <string name="show_games">Показать</string>
+    <string name="show_games_no_tags">Показать (чтобы добавить теги, удерживайте игру)</string>
+    <string name="all_games">Все игры</string>
+    <string name="games_without_tags">Игры без тегов</string>
+    <string name="games_with_tag">Тег «%1$s»</string>
+    <string name="added_on">Добавлено: %1$s</string>
+    <string name="last_played">Последний запуск: %1$s</string>
+    <string name="not_played">Ещё не запускалась</string>
+    <string name="tags_are">Теги: %1$s</string>
+    <string name="more_options">Другие действия</string>
+    <string name="controllers">Геймпады</string>
+    <string name="transfer">Перенос данных</string>
+    <string name="app_language">Язык (Language)</string>
+    <string name="about">О приложении</string>
+
+    <!-- What was found in a game's folder -->
+    <string name="no_exe">Внутри нет файла exe</string>
+    <string name="no_playable_game">Не найдена игра, которую может запустить это приложение</string>
+    <string name="packed_exe">Самораспаковывающийся exe. Нажмите, чтобы распаковать</string>
+    <string name="unplayable_cpu">Игра собрана в GameMaker YYC для другого типа процессора, поэтому запустить её нельзя</string>
+    <string name="unplayable_new">Игра сделана в GameMaker Studio 2 или новее, поэтому запустить её пока нельзя</string>
+    <string name="unplayable_old">Игра сделана в ранней версии GameMaker: Studio, поэтому запустить её пока нельзя</string>
+    <string name="no_game_here">В этой папке не найдена игра, которую может запустить это приложение. Возможно, она сделана способом, который пока не поддерживается.</string>
+
+    <!-- The menu of a game, its readme and its tags -->
+    <string name="read_readme">Читать readme</string>
+    <string name="set_tags">Изменить теги</string>
+    <string name="saves">Сохранения</string>
+    <string name="bug_reports">Отчёты об ошибках (%1$d)</string>
+    <string name="no_readme">Файл readme не найден</string>
+    <string name="cant_read_readme">Не удалось прочитать readme: %1$s</string>
+    <string name="new_tag">Новый тег</string>
+    <string name="no_tags_yet">Тегов пока нет. Их можно создать кнопкой «Новый тег».\n\nНапример: пройдено, играю, сложная</string>
+    <string name="tag_example">Например: пройдено</string>
+    <string name="delete_game">Удалить «%1$s»?\nСохранения этой игры тоже исчезнут.</string>
+    <string name="delete_game_and_reports">Удалить «%1$s»?\nСохранения и отчёты об ошибках этой игры (%2$d) тоже исчезнут.</string>
+    <string name="cant_delete">Не удалось удалить</string>
+
+    <!-- Adding and unpacking games -->
+    <string name="adding">Добавление: %1$s</string>
+    <string name="stop_adding">Остановить добавление</string>
+    <string name="stopped_adding">Добавление остановлено</string>
+    <string name="added">Добавлено: %1$s</string>
+    <string name="cant_add">Не удалось добавить: %1$s</string>
+    <string name="unpack">Распаковать</string>
+    <string name="unpack_message">«%1$s» — это самораспаковывающийся exe с файлами игры. Чтобы играть, его нужно сначала распаковать (%2$s).\n\nФайлы появятся в папке «%3$s» рядом с exe.</string>
+    <string name="unpacking">Распаковка: %1$s</string>
+    <string name="stop_unpacking">Остановить распаковку</string>
+    <string name="stopped_unpacking">Распаковка остановлена</string>
+    <string name="unpacked">Распаковано</string>
+    <string name="unpacked_name">Распаковано: %1$s</string>
+    <string name="unpacked_message">Файлы находятся в папке «%1$s».\n\nИсходный exe (%2$s, %3$s) для игры больше не нужен. Удалить его, чтобы освободить место?</string>
+    <string name="keep">Оставить</string>
+    <string name="cant_unpack">Не удалось распаковать: %1$s</string>
+    <string name="cant_read_exe">Не удалось прочитать содержимое этого exe</string>
+
+    <!-- Why something failed -->
+    <string name="file_cut_off">Файл повреждён или обрывается</string>
+    <string name="file_not_found">Файл не найден или не открывается</string>
+    <string name="cant_open">Не удалось открыть файл</string>
+    <string name="cant_read">Не удалось прочитать: %1$s</string>
+    <string name="storage_full">Недостаточно свободного места</string>
+    <string name="space_needed">Недостаточно свободного места (нужно ещё %1$s).</string>
+    <string name="no_memory">Недостаточно памяти</string>
+    <string name="cant_make_folder">Не удалось создать папку: %1$s</string>
+    <string name="cant_rename_folder">Не удалось переименовать папку</string>
+    <string name="cant_write">Не удалось записать файл: %1$s</string>
+    <string name="not_an_archive">Файл повреждён или не является архивом ZIP, 7z, RAR или самораспаковывающимся exe</string>
+    <string name="has_password">Файлы с паролем не поддерживаются</string>
+    <string name="in_parts">Архивы, разделённые на части, не поддерживаются</string>
+    <string name="unknown_compression">Этот способ сжатия не поддерживается (%1$s)</string>
+    <string name="damaged">Файл повреждён</string>
+    <string name="damaged_detail">Файл повреждён (%1$s)</string>
+    <string name="empty_archive">Внутри ничего нет</string>
+
+    <!-- About this app -->
+    <string name="check_for_update">Проверить наличие новой версии</string>
+    <string name="check_for_update_detail">Открывает страницу загрузки в браузере. Новую версию можно установить поверх этой (игры и сохранения останутся)</string>
+    <string name="source_code">Исходный код</string>
+    <string name="source_code_detail">Открывает страницу этого приложения в браузере</string>
+    <string name="licences">Лицензии</string>
+    <string name="licences_detail">Полные тексты лицензий этого приложения и его компонентов</string>
+    <string name="about_text">Приложение для запуска на Android игр для Windows, сделанных в GameMaker 8, 8.2 и GameMaker: Studio 1.4. Игр в нём нет: скачивайте их там, где их публикуют авторы.\n\nЭто неофициальное приложение, не связанное с разработчиками GameMaker. Оно не подключается к интернету.\n\nЭто свободное программное обеспечение на основе OpenGMK, которое распространяется по Стандартной общественной лицензии GNU версии 2. Каждый может использовать, изменять и распространять его, но без каких-либо гарантий.</string>
+    <string name="no_browser">Браузер не найден: %1$s</string>
+
+    <!-- Transferring data to another device -->
+    <string name="transfer_text">Собирает сохранения, теги, расположение кнопок и прочее в один файл, который можно перенести на другое устройство.</string>
+    <string name="export_saves">Экспорт сохранений и настроек</string>
+    <string name="export_saves_detail">Небольшой файл без самих игр</string>
+    <string name="export_everything">Экспорт вместе с играми</string>
+    <string name="export_everything_detail">Переносит весь список на новое устройство как есть</string>
+    <string name="import_file">Импорт файла</string>
+    <string name="import_file_detail">Выберите файл, созданный одним из двух способов выше</string>
+    <string name="checking_export">Проверка данных для экспорта</string>
+    <string name="exporting">Экспорт</string>
+    <string name="stop_exporting">Остановить экспорт</string>
+    <string name="exported">Экспорт завершён</string>
+    <string name="cant_export">Не удалось экспортировать</string>
+    <plurals name="export_everything_games">
+        <item quantity="one">%1$d игра (%2$s), сохранения и настройки (теги, часы и другие) будут собраны в один файл.</item>
+        <item quantity="few">%1$d игры (%2$s), сохранения и настройки (теги, часы и другие) будут собраны в один файл.</item>
+        <item quantity="many">%1$d игр (%2$s), сохранения и настройки (теги, часы и другие) будут собраны в один файл.</item>
+        <item quantity="other">%1$d игры (%2$s), сохранения и настройки (теги, часы и другие) будут собраны в один файл.</item>
+    </plurals>
+    <string name="export_everything_notes">Это займёт время. Не закрывайте приложение, пока всё не закончится.\n\nФайл нужен для переноса с одного вашего устройства на другое. Игры принадлежат их авторам, поэтому не передавайте его другим людям.</string>
+    <plurals name="export_saves_games">
+        <item quantity="one">Будут экспортированы сохранения %1$d игры (%2$s) и настройки (теги, часы и другие).</item>
+        <item quantity="few">Будут экспортированы сохранения %1$d игр (%2$s) и настройки (теги, часы и другие).</item>
+        <item quantity="many">Будут экспортированы сохранения %1$d игр (%2$s) и настройки (теги, часы и другие).</item>
+        <item quantity="other">Будут экспортированы сохранения %1$d игры (%2$s) и настройки (теги, часы и другие).</item>
+    </plurals>
+    <string name="export_settings_only">Игр с сохранениями пока нет. Будут экспортированы только настройки (теги, часы и другие).</string>
+    <string name="export_saves_notes">Самих игр в файле нет. На новом устройстве сначала добавьте игры, а затем импортируйте этот файл.</string>
+    <string name="choose_place">Выбрать место</string>
+    <string name="file_of_everything">IWannaOpen игры и сохранения %1$s.zip</string>
+    <string name="file_of_saves">IWannaOpen сохранения %1$s.zip</string>
+    <string name="file_of_game_saves">%1$s сохранения %2$s.zip</string>
+
+    <!-- Importing what was exported -->
+    <string name="checking_file">Проверка файла</string>
+    <string name="importing">Импорт</string>
+    <string name="stop_importing">Остановить импорт</string>
+    <string name="imported">Импорт завершён</string>
+    <string name="cant_import">Не удалось импортировать</string>
+    <string name="not_our_file">Этот файл создан не этим приложением.\n\nЧтобы добавить игру, например из ZIP, нажмите «Добавить игру».</string>
+    <string name="newer_version">Этот файл создан более новой версией приложения. Сначала обновите приложение, а затем импортируйте файл.</string>
+    <string name="missing_end">Файл обрывается (%1$s). Экспортируйте его заново.</string>
+    <string name="import_title">Импорт данных</string>
+    <string name="import_button">Импортировать</string>
+    <string name="exported_on">Дата экспорта: %1$s.</string>
+    <string name="import_new_games">■ Будет добавлено игр: %1$d (%2$s)\n%3$s</string>
+    <string name="import_saves_for">■ Игры, которые получат сохранения: %1$d\n%2$s</string>
+    <string name="import_missing">■ Игры, которых нет на этом устройстве (или здесь другая версия): %1$d\n%2$s\nЕсли добавить эти игры и импортировать файл ещё раз, они тоже получат сохранения. Если отличается только версия, удерживайте игру и выберите этот файл через «Сохранения» → «Импортировать».</string>
+    <string name="import_differing">■ Игры, у которых сохранения на устройстве и в файле различаются: %1$d</string>
+    <string name="newer_in_file">Новее в файле: %1$s</string>
+    <string name="newer_here">Новее на этом устройстве: %1$s</string>
+    <string name="use_newer">Взять более новые</string>
+    <string name="use_file">Взять из файла</string>
+    <string name="use_here">Оставить те, что на устройстве</string>
+    <string name="import_nothing_new">Сохранения на этом устройстве такие же, как в файле.</string>
+    <string name="import_settings">Импортировать также сортировку, часы, расположение кнопок для всех игр и клавиши геймпада</string>
+    <string name="and_more">%1$s и ещё %2$d</string>
+    <plurals name="games_added">
+        <item quantity="one">Добавлена %1$d игра.</item>
+        <item quantity="few">Добавлены %1$d игры.</item>
+        <item quantity="many">Добавлено %1$d игр.</item>
+        <item quantity="other">Добавлено %1$d игры.</item>
+    </plurals>
+    <plurals name="saves_imported">
+        <item quantity="one">Импортированы сохранения %1$d игры.</item>
+        <item quantity="few">Импортированы сохранения %1$d игр.</item>
+        <item quantity="many">Импортированы сохранения %1$d игр.</item>
+        <item quantity="other">Импортированы сохранения %1$d игры.</item>
+    </plurals>
+    <string name="saves_replaced">Заменённые сохранения (игр: %1$d) можно вернуть: удерживайте игру и выберите «Сохранения».</string>
+    <string name="settings_imported">Теги и другие настройки импортированы.</string>
+
+    <!-- The saves of one game -->
+    <string name="checking_saves">Проверка сохранений</string>
+    <string name="cant_read_saves">Не удалось прочитать сохранения</string>
+    <string name="saves_of">Сохранения: %1$s</string>
+    <string name="no_saves">У этой игры пока нет сохранений.</string>
+    <string name="save_files">Файлов: %1$d (%2$s)\nПоследнее сохранение: %3$s</string>
+    <string name="registry_values">Значений в реестре: %1$d</string>
+    <string name="export_button">Экспортировать</string>
+    <string name="export_game_detail">Создаёт один файл для импорта на другом устройстве или резервной копии</string>
+    <string name="import_game_detail">Выберите файл, созданный этим приложением, или файлы, которые игра сохранила в Windows (сколько угодно)</string>
+    <string name="undo_import">Отменить импорт</string>
+    <string name="undo_import_detail">Возвращает сохранения, которые были до импорта (%1$s)</string>
+    <string name="undo_import_confirm">Вернуть сохранения игры «%1$s», которые были до импорта (%2$s)?\n\nТекущие сохранения останутся в запасе, так что и это можно будет отменить.</string>
+    <string name="redo_import">Отменить возврат</string>
+    <string name="redo_import_detail">Возвращает сохранения, которые были до возврата (%1$s)</string>
+    <string name="redo_import_confirm">Вернуть сохранения игры «%1$s», которые были до возврата (%2$s)?\n\nТекущие сохранения останутся в запасе, так что и это можно будет отменить.</string>
+    <string name="go_back">Вернуть</string>
+    <string name="going_back">Возврат прежних сохранений</string>
+    <string name="went_back">Прежние сохранения возвращены</string>
+    <string name="cant_go_back">Не удалось вернуть сохранения</string>
+    <string name="cant_keep_saves">Не удалось сделать копию текущих сохранений</string>
+    <string name="cant_read_kept_saves">Не удалось прочитать запасную копию сохранений</string>
+    <string name="game_not_found">Игра не найдена</string>
+    <string name="current_saves_kept">Текущие сохранения останутся в запасе: их можно вернуть позже через «Отменить импорт».</string>
+    <string name="no_saves_in_file">В этом файле нет сохранений игры «%1$s».</string>
+    <string name="other_exe">Внимание: сохранения в этом файле — от игры «%1$s», у которой другой exe. Возможно, это другая игра или другая версия.</string>
+    <string name="saves_in_file">В файле: последнее сохранение %1$s (файлов: %2$d)</string>
+    <string name="saves_in_file_exported">В файле: экспортировано %1$s</string>
+    <string name="saves_here">На этом устройстве: последнее сохранение %1$s</string>
+    <string name="import_saves_title">Импорт сохранений</string>
+    <string name="imported_saves">Сохранения импортированы</string>
+    <string name="loose_files">Эти файлы будут помещены в папку «%1$s»:</string>
+    <string name="loose_replaces">• %1$s (заменит текущий)</string>
+    <string name="loose_new">• %1$s (новый)</string>
+    <string name="loose_refused">Эти файлы не похожи на сохранения, поэтому они пропущены:\n%1$s\n(Если сохранения лежат в архиве ZIP или подобном, сначала распакуйте его.)</string>
+
+    <!-- Bug reports -->
+    <string name="reports_of">Отчёты об ошибках: %1$s</string>
+    <string name="report_of_error">(игра остановилась из-за ошибки)</string>
+    <string name="no_note">(без заметки)</string>
+    <string name="report_contents">Внутри — изображения, звук, нажатые клавиши, ваши сохранения и другое (%1$s). Отчёт не покидает это устройство, пока вы его не экспортируете.</string>
+    <string name="write_note">Написать заметку</string>
+    <string name="note_hint">Что было не так</string>
+    <string name="note_of">Заметка: %1$s</string>
+    <string name="cant_save_note">Не удалось сохранить заметку</string>
+    <string name="delete_report">Удалить отчёт об ошибке (%1$s)?</string>
+    <string name="export_report">Экспорт отчёта об ошибке</string>
+    <string name="export_public">Экспорт публичной версии</string>
+    <string name="export_public_detail">Для мест, которые видны всем, например issue на GitHub. Изображения, звуки и тексты игры не включаются. Включаются нажатые клавиши и введённый текст, ваши сохранения, заметка и сведения о приложении и устройстве</string>
+    <string name="export_full">Экспорт полного отчёта</string>
+    <string name="export_full_detail">Включает также изображения, звук и внутренние значения игры. Графика и звуки игры принадлежат её автору, поэтому передавайте такой отчёт только лично и не выкладывайте туда, где его увидят все</string>
+    <string name="open_report_page">Открыть страницу отчётов</string>
+    <string name="open_report_page_detail">Прикрепите файл публичной версии к странице, которая откроется в браузере. Всё на этой странице видно всем</string>
+    <string name="exported_public">Публичная версия отчёта экспортирована</string>
+    <string name="exported_report">Отчёт об ошибке экспортирован</string>
+    <string name="cant_export_because">Не удалось экспортировать: %1$s</string>
+
+    <!-- While a game is played, and its menu -->
+    <string name="back_again">Вернитесь назад ещё раз, чтобы открыть меню</string>
+    <string name="paused">Пауза</string>
+    <string name="back_to_game">Вернуться в игру</string>
+    <string name="press_key">Нажать клавишу</string>
+    <string name="edit_buttons">Настроить кнопки</string>
+    <string name="controller">Геймпад</string>
+    <string name="zoom">Масштаб</string>
+    <string name="clock">Часы</string>
+    <string name="save_report">Сохранить отчёт об ошибке</string>
+    <string name="quit_game">Выйти из игры</string>
+    <string name="game_stopped">Игра остановилась</string>
+    <string name="cant_run_game">Не удалось запустить игру</string>
+    <string name="report_was_saved">Отчёт об ошибке сохранён (чтобы увидеть его, удерживайте эту игру в списке игр).</string>
+    <string name="saving_report">Сохранение отчёта об ошибке…</string>
+    <string name="report_saved">Отчёт об ошибке сохранён</string>
+    <string name="cant_save_report">Не удалось сохранить отчёт об ошибке: %1$s</string>
+    <string name="note_title">Заметка о том, что было не так</string>
+    <string name="note_example">Например: босс выглядит странно</string>
+    <string name="note_saved">Заметка сохранена</string>
+    <string name="windows_abort">Прервать</string>
+    <string name="windows_retry">Повтор</string>
+    <string name="windows_ignore">Пропустить</string>
+    <string name="windows_try_again">Повторить</string>
+    <string name="windows_continue">Продолжить</string>
+
+    <!-- Where the clock is -->
+    <string name="clock_hidden">Не показывать</string>
+    <string name="top_right">Справа вверху</string>
+    <string name="top_left">Слева вверху</string>
+    <string name="top_centre">Вверху по центру</string>
+    <string name="bottom_right">Справа внизу</string>
+    <string name="bottom_left">Слева внизу</string>
+
+    <!-- Zooming into the game's picture -->
+    <string name="zoom_hint">Двумя пальцами — изменить масштаб, одним — двигать</string>
+    <string name="zoom_reset">Сбросить</string>
+    <string name="zoom_fill">На весь экран</string>
+
+    <!-- Editing the buttons on the screen -->
+    <string name="add_button">+ Кнопка</string>
+    <string name="built_in_layout">По умолчанию</string>
+    <string name="for_all_games">Для всех игр</string>
+    <string name="for_this_game">Для этой игры</string>
+    <string name="edit_hint_move">Перетаскивайте, чтобы двигать; двумя пальцами меняйте размер</string>
+    <string name="edit_hint_tap">Нажмите, чтобы сменить клавишу или убрать кнопку</string>
+    <string name="key_for_new_button">Клавиша для новой кнопки</string>
+    <string name="button_settings">Кнопка</string>
+    <string name="key_is">Клавиша: %1$s (нажмите, чтобы сменить)</string>
+    <string name="size">Размер</string>
+    <string name="remove_button">Убрать эту кнопку</string>
+    <string name="pick_key">Выберите клавишу</string>
+    <string name="cant_save_layout">Не удалось сохранить расположение кнопок</string>
+
+    <!-- Lists of keys -->
+    <string name="keys_button">Клав.</string>
+    <string name="report_button">Отчёт</string>
+    <string name="key_list">Список клавиш</string>
+    <string name="bug_report">Отчёт об ошибке</string>
+    <string name="open_key_list">Открыть список клавиш</string>
+    <string name="keep_open">Не закрывать</string>
+    <string name="key_pressed">Нажата клавиша %1$s</string>
+
+    <!-- Game controllers -->
+    <string name="pad_first_time">Назначение кнопок и настройка на случай задержки — в меню (дважды назад), пункт «Геймпад»</string>
+    <string name="pad_no_key">Для «%1$s» нет клавиши (её можно выбрать в меню, пункт «Геймпад»)</string>
+    <string name="pad_connected">Подключено: %1$s</string>
+    <string name="pad_not_connected">Геймпад не подключён. Подключите его к телефону по USB или Bluetooth.</string>
+    <string name="pad_how">Нажмите кнопку, и её строка подсветится. Нажмите на строку, чтобы сменить клавишу.</string>
+    <string name="pad_reset">Сбросить клавиши</string>
+    <string name="pad_key_for">Клавиша для «%1$s»</string>
+    <string name="pad_no_key_short">Нет</string>
+    <string name="cant_save_keys">Не удалось сохранить клавиши</string>
+    <string name="key_shift">Shift (прыжок)</string>
+    <string name="key_z">Z (выстрел)</string>
+    <string name="key_r">R (заново)</string>
+    <string name="key_f2">F2 (главный экран)</string>
+    <string name="key_enter">Enter (подтвердить)</string>
+    <string name="pad_arrow">Крестовина, левый стик %1$s</string>
+    <string name="pad_left_stick">Нажатие левого стика</string>
+    <string name="pad_right_stick">Нажатие правого стика</string>
+    <string name="pad_button">Кнопка %1$d</string>
+    <string name="pad_capture">Захват</string>
+    <string name="pad_touchpad">Сенсорная панель</string>
+    <string name="pad_view">Вид</string>
+    <string name="pad_menu">Меню</string>
+    <string name="pad_name_and_place">%1$s (%2$s)</string>
+    <string name="pad_bottom">снизу</string>
+    <string name="pad_right">справа</string>
+    <string name="pad_left">слева</string>
+    <string name="pad_top">сверху</string>
+
+    <!-- Controllers that are slow over Bluetooth -->
+    <string name="awake">Уменьшить задержку Bluetooth</string>
+    <string name="awake_text">Чтобы экономить заряд, Android часто приостанавливает связь по Bluetooth. С некоторыми геймпадами пауза длится до половины секунды, и кнопка, нажатая в это время, срабатывает с опозданием.\n\nЕсли включить эту настройку, приложение во время игры будет постоянно отправлять геймпаду небольшой запрос, чтобы связь не прерывалась. Телефон и геймпад будут разряжаться немного быстрее.\n\nДалее Android запросит разрешение «Устройства поблизости». Оно нужно только для запросов к геймпаду: приложение не ищет другие устройства и не определяет ваше местоположение.</string>
+    <string name="turn_on">Включить</string>
+    <string name="awake_needs_permission">Без разрешения «Устройства поблизости» включить нельзя. Его можно дать в настройках телефона, в разделе «Разрешения» этого приложения.</string>
+    <string name="awake_off">Включите, если кнопки срабатывают с опозданием</string>
+    <string name="awake_no_permission">Не работает: нет разрешения «Устройства поблизости»</string>
+    <string name="awake_working">Работает. Если кнопки иногда всё равно запаздывают, нажмите здесь</string>
+    <string name="awake_trying">Запрос к геймпаду…</string>
+    <string name="awake_failed">Этот геймпад не отвечает на запросы, поэтому с ним это не работает</string>
+    <string name="awake_idle">Включено. Сейчас нет подключённого геймпада, которому это нужно</string>
+    <string name="searches_title">Если кнопки иногда запаздывают</string>
+    <string name="searches_text">Пока телефон ищет поблизости наушники и другие устройства, сигналы геймпада ждут. Приложение не может этому помешать, но если отключить такой поиск в настройках телефона, задержка станет ещё меньше.\n\nНастройки → ваш профиль вверху → Все сервисы → Устройства → отключите «Искать устройства рядом»\n\nЕсли не получается найти, введите в поиске настроек «устройства». На разных телефонах названия и расположение могут отличаться.\n\nПосле отключения телефон перестанет предлагать подключить новые наушники и подобные устройства, когда они рядом.</string>
+</resources>

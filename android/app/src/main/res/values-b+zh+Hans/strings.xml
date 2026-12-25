@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 简体中文。各条文字的说明见 ../values/strings.xml（英语） -->
+<resources>
+    <string name="language">zh-Hans</string>
+    <string name="list_separator">、</string>
+
+    <!-- Buttons and short words used everywhere -->
+    <string name="ok">确定</string>
+    <string name="cancel">取消</string>
+    <string name="close">关闭</string>
+    <string name="yes">是</string>
+    <string name="no">否</string>
+    <string name="save">保存</string>
+    <string name="add">添加</string>
+    <string name="delete">删除</string>
+    <string name="done">完成</string>
+    <string name="open_settings">打开设置</string>
+    <string name="stopped">已停止</string>
+    <string name="try_again">请重试</string>
+
+    <!-- The list of games -->
+    <string name="looking_for_games">正在查找游戏…</string>
+    <string name="checking_sizes">正在查看游戏的大小…</string>
+    <string name="no_games">还没有游戏。请点按“添加游戏”，选择下载好的游戏的 ZIP、7z 或 RAR 文件。\n\n如果要从旧设备搬过来，请使用“⋮”→“数据迁移”。</string>
+    <string name="no_untagged_games">没有未加标签的游戏</string>
+    <string name="no_tagged_games">没有标签为“%1$s”的游戏</string>
+    <string name="list_hint">点按开始游戏，长按可查看 readme、设置标签、管理存档或删除</string>
+    <string name="add_game">添加游戏（ZIP、7z、RAR）</string>
+    <string name="please_wait">请稍候…</string>
+    <string name="stopping">正在停止…</string>
+    <string name="working">%1$s…</string>
+    <string name="working_percent">%1$s（%2$d%%）</string>
+    <string name="busy">%1$s…\n请等它完成后再试</string>
+    <string name="sort_by">排序方式</string>
+    <string name="sort_name">按名称</string>
+    <string name="sort_newest">最近添加的在前</string>
+    <string name="sort_oldest">最早添加的在前</string>
+    <string name="sort_played">最近玩过的在前</string>
+    <string name="sort_largest">从大到小</string>
+    <string name="sort_smallest">从小到大</string>
+    <string name="tag_all">标签：全部</string>
+    <string name="tag_none">标签：无</string>
+    <string name="tag_is">标签：%1$s</string>
+    <string name="show_games">显示哪些游戏</string>
+    <string name="show_games_no_tags">显示哪些游戏（长按游戏可以加标签）</string>
+    <string name="all_games">所有游戏</string>
+    <string name="games_without_tags">未加标签的游戏</string>
+    <string name="games_with_tag">标签“%1$s”</string>
+    <string name="added_on">添加：%1$s</string>
+    <string name="last_played">上次游玩：%1$s</string>
+    <string name="not_played">还没玩过</string>
+    <string name="tags_are">标签：%1$s</string>
+    <string name="more_options">更多</string>
+    <string name="controllers">手柄</string>
+    <string name="transfer">数据迁移</string>
+    <string name="app_language">语言（Language）</string>
+    <string name="about">关于本应用</string>
+
+    <!-- What was found in a game's folder -->
+    <string name="no_exe">里面没有 exe 文件</string>
+    <string name="no_playable_game">没有找到本应用能运行的游戏</string>
+    <string name="packed_exe">这是自解压 exe，点按即可解压</string>
+    <string name="unplayable_cpu">这个游戏是用 GameMaker 的 YYC 为另一种处理器制作的，无法运行</string>
+    <string name="unplayable_new">这个游戏是用 GameMaker Studio 2 或更新的版本制作的，暂时无法运行</string>
+    <string name="unplayable_old">这个游戏是用早期的 GameMaker: Studio 制作的，暂时无法运行</string>
+    <string name="no_game_here">在这个文件夹里没有找到本应用能运行的游戏。它的制作方式可能还不受支持。</string>
+
+    <!-- The menu of a game, its readme and its tags -->
+    <string name="read_readme">查看 readme</string>
+    <string name="set_tags">设置标签</string>
+    <string name="saves">存档</string>
+    <string name="bug_reports">错误报告（%1$d）</string>
+    <string name="no_readme">没有找到 readme</string>
+    <string name="cant_read_readme">无法读取 readme：%1$s</string>
+    <string name="new_tag">新建标签</string>
+    <string name="no_tags_yet">还没有标签。可以用“新建标签”来创建。\n\n例如：已通关、在玩、很难</string>
+    <string name="tag_example">例如：已通关</string>
+    <string name="delete_game">要删除“%1$s”吗？\n它的存档也会一起消失。</string>
+    <string name="delete_game_and_reports">要删除“%1$s”吗？\n它的存档和错误报告（%2$d）也会一起消失。</string>
+    <string name="cant_delete">无法删除</string>
+
+    <!-- Adding and unpacking games -->
+    <string name="adding">正在添加：%1$s</string>
+    <string name="stop_adding">停止添加</string>
+    <string name="stopped_adding">已停止添加</string>
+    <string name="added">已添加：%1$s</string>
+    <string name="cant_add">无法添加：%1$s</string>
+    <string name="unpack">解压</string>
+    <string name="unpack_message">“%1$s”是包含游戏文件的自解压 exe，需要先解压才能玩（%2$s）。\n\n解压出来的文件会放进与 exe 同一位置的“%3$s”文件夹。</string>
+    <string name="unpacking">正在解压：%1$s</string>
+    <string name="stop_unpacking">停止解压</string>
+    <string name="stopped_unpacking">已停止解压</string>
+    <string name="unpacked">解压完成</string>
+    <string name="unpacked_name">已解压：%1$s</string>
+    <string name="unpacked_message">已解压到“%1$s”文件夹。\n\n玩游戏已经不再需要原来的 exe（%2$s，%3$s）。要删除它来腾出空间吗？</string>
+    <string name="keep">保留</string>
+    <string name="cant_unpack">无法解压：%1$s</string>
+    <string name="cant_read_exe">无法读取这个 exe 的内容</string>
+
+    <!-- Why something failed -->
+    <string name="file_cut_off">文件已损坏或不完整</string>
+    <string name="file_not_found">找不到文件，或者无法打开</string>
+    <string name="cant_open">无法打开文件</string>
+    <string name="cant_read">无法读取：%1$s</string>
+    <string name="storage_full">存储空间不足</string>
+    <string name="space_needed">存储空间不足（还需要 %1$s）。</string>
+    <string name="no_memory">内存不足</string>
+    <string name="cant_make_folder">无法创建文件夹：%1$s</string>
+    <string name="cant_rename_folder">无法更改文件夹的名称</string>
+    <string name="cant_write">无法写入：%1$s</string>
+    <string name="not_an_archive">这不是 ZIP、7z、RAR 或自解压 exe 文件，或者文件已损坏</string>
+    <string name="has_password">不支持带密码的文件</string>
+    <string name="in_parts">不支持分卷文件</string>
+    <string name="unknown_compression">不支持这种压缩方式（%1$s）</string>
+    <string name="damaged">文件已损坏</string>
+    <string name="damaged_detail">文件已损坏（%1$s）</string>
+    <string name="empty_archive">里面是空的</string>
+
+    <!-- About this app -->
+    <string name="check_for_update">查看有没有新版本</string>
+    <string name="check_for_update_detail">在浏览器中打开下载页面。新版本可以直接覆盖安装（游戏和存档都会保留）</string>
+    <string name="source_code">源代码</string>
+    <string name="source_code_detail">在浏览器中打开本应用的页面</string>
+    <string name="licences">许可证</string>
+    <string name="licences_detail">本应用及其使用的组件的许可证全文</string>
+    <string name="about_text">这个应用可以在 Android 上玩用 GameMaker 8、8.2 和 GameMaker: Studio 1.4 制作的 Windows 游戏。应用里不包含任何游戏，请从作者发布游戏的地方自行获取。\n\n这是非官方应用，与 GameMaker 的开发商无关。它不会连接互联网。\n\n这是基于 OpenGMK 的自由软件，按照 GNU 通用公共许可证第 2 版发布。任何人都可以使用、修改和再分发，但不提供任何担保。</string>
+    <string name="no_browser">没有浏览器：%1$s</string>
+
+    <!-- Transferring data to another device -->
+    <string name="transfer_text">把存档、标签、按键布局等合成一个文件，就可以搬到另一台设备上。</string>
+    <string name="export_saves">导出存档和设置</string>
+    <string name="export_saves_detail">生成一个小文件，不包含游戏本身</string>
+    <string name="export_everything">连同游戏一起导出</string>
+    <string name="export_everything_detail">把现在的列表原样搬到新设备</string>
+    <string name="import_file">导入文件</string>
+    <string name="import_file_detail">选择用上面任一方式导出的文件</string>
+    <string name="checking_export">正在查看要导出的数据</string>
+    <string name="exporting">正在导出</string>
+    <string name="stop_exporting">停止导出</string>
+    <string name="exported">已导出</string>
+    <string name="cant_export">无法导出</string>
+    <plurals name="export_everything_games">
+        <item quantity="other">把 %1$d 个游戏（%2$s）和它们的存档，以及标签、时钟等设置合成一个文件。</item>
+    </plurals>
+    <string name="export_everything_notes">这需要一些时间，完成之前请不要关闭本应用。\n\n这个功能是用来在你自己的设备之间搬数据的。游戏属于各自的作者，请不要把文件交给别人。</string>
+    <plurals name="export_saves_games">
+        <item quantity="other">导出 %1$d 个游戏的存档（%2$s），以及标签、时钟等设置。</item>
+    </plurals>
+    <string name="export_settings_only">还没有哪个游戏有存档。只会导出标签、时钟等设置。</string>
+    <string name="export_saves_notes">文件里不包含游戏本身。在新设备上，请先添加游戏，再导入这个文件。</string>
+    <string name="choose_place">选择保存位置</string>
+    <string name="file_of_everything">IWannaOpen 游戏和存档 %1$s.zip</string>
+    <string name="file_of_saves">IWannaOpen 存档 %1$s.zip</string>
+    <string name="file_of_game_saves">%1$s 存档 %2$s.zip</string>
+
+    <!-- Importing what was exported -->
+    <string name="checking_file">正在检查文件</string>
+    <string name="importing">正在导入</string>
+    <string name="stop_importing">停止导入</string>
+    <string name="imported">已导入</string>
+    <string name="cant_import">无法导入</string>
+    <string name="not_our_file">这不是用本应用导出的文件。\n\n游戏的 ZIP 等文件，请用“添加游戏”来选择。</string>
+    <string name="newer_version">这个文件是用更新版本的应用导出的。请先更新本应用，再导入。</string>
+    <string name="missing_end">文件不完整（%1$s）。请重新导出。</string>
+    <string name="import_title">导入数据</string>
+    <string name="import_button">导入</string>
+    <string name="exported_on">这是 %1$s 导出的数据。</string>
+    <string name="import_new_games">■ 要添加的游戏：%1$d 个（%2$s）\n%3$s</string>
+    <string name="import_saves_for">■ 要放入存档的游戏：%1$d 个\n%2$s</string>
+    <string name="import_missing">■ 这台设备上没有（或版本不同）的游戏：%1$d 个\n%2$s\n先添加这些游戏，再导入一次这个文件，就会放入存档。如果只是版本不同，请长按游戏，在“存档”→“导入”中选择这个文件。</string>
+    <string name="import_differing">■ 设备上和文件里的存档不同的游戏：%1$d 个</string>
+    <string name="newer_in_file">文件里的更新：%1$s</string>
+    <string name="newer_here">设备上的更新：%1$s</string>
+    <string name="use_newer">使用较新的</string>
+    <string name="use_file">使用文件里的</string>
+    <string name="use_here">保留设备上的</string>
+    <string name="import_nothing_new">设备上的存档和文件里的相同。</string>
+    <string name="import_settings">同时导入排序方式、时钟、所有游戏通用的按键布局和手柄按键</string>
+    <string name="and_more">%1$s，还有 %2$d 个</string>
+    <plurals name="games_added">
+        <item quantity="other">添加了 %1$d 个游戏。</item>
+    </plurals>
+    <plurals name="saves_imported">
+        <item quantity="other">导入了 %1$d 个游戏的存档。</item>
+    </plurals>
+    <string name="saves_replaced">被替换的存档（%1$d 个游戏）可以恢复：长按游戏，选择“存档”。</string>
+    <string name="settings_imported">已导入标签等设置。</string>
+
+    <!-- The saves of one game -->
+    <string name="checking_saves">正在查看存档</string>
+    <string name="cant_read_saves">无法读取存档</string>
+    <string name="saves_of">存档：%1$s</string>
+    <string name="no_saves">这个游戏还没有存档。</string>
+    <string name="save_files">文件：%1$d 个（%2$s）\n上次保存：%3$s</string>
+    <string name="registry_values">注册表的值：%1$d 个</string>
+    <string name="export_button">导出</string>
+    <string name="export_game_detail">生成一个文件，可以在另一台设备上导入，也可以留作备份</string>
+    <string name="import_game_detail">选择用本应用导出的文件，或者在 Windows 上玩时生成的存档文件（可以选多个）</string>
+    <string name="undo_import">撤销导入</string>
+    <string name="undo_import_detail">恢复到 %1$s 导入之前的存档</string>
+    <string name="undo_import_confirm">要把“%1$s”的存档恢复到 %2$s 导入之前的状态吗？\n\n现在的存档会保留下来，所以之后还可以换回来。</string>
+    <string name="redo_import">撤销恢复</string>
+    <string name="redo_import_detail">换回 %1$s 恢复之前的存档</string>
+    <string name="redo_import_confirm">要把“%1$s”的存档换回 %2$s 恢复之前的状态吗？\n\n现在的存档会保留下来，所以之后还可以换回来。</string>
+    <string name="go_back">恢复</string>
+    <string name="going_back">正在恢复存档</string>
+    <string name="went_back">已恢复</string>
+    <string name="cant_go_back">无法恢复</string>
+    <string name="cant_keep_saves">无法备份现在的存档</string>
+    <string name="cant_read_kept_saves">无法读取备份的存档</string>
+    <string name="game_not_found">找不到游戏</string>
+    <string name="current_saves_kept">现在的存档会保留下来，之后可以用“撤销导入”恢复。</string>
+    <string name="no_saves_in_file">这个文件里没有“%1$s”的存档。</string>
+    <string name="other_exe">注意：这个文件里的存档来自“%1$s”，它的 exe 与这个游戏不同。可能是别的游戏，或者是别的版本。</string>
+    <string name="saves_in_file">文件里的存档：%2$d 个文件，上次保存 %1$s</string>
+    <string name="saves_in_file_exported">文件里的存档：%1$s 导出</string>
+    <string name="saves_here">设备上的存档：上次保存 %1$s</string>
+    <string name="import_saves_title">导入存档</string>
+    <string name="imported_saves">已导入存档</string>
+    <string name="loose_files">下面的文件会放进“%1$s”的文件夹：</string>
+    <string name="loose_replaces">• %1$s（替换现有的）</string>
+    <string name="loose_new">• %1$s（新增）</string>
+    <string name="loose_refused">下面的文件看起来不是存档，不会放入：\n%1$s\n（如果存档在 ZIP 等压缩文件里，请先解压再选择）</string>
+
+    <!-- Bug reports -->
+    <string name="reports_of">错误报告：%1$s</string>
+    <string name="report_of_error">（因错误停止时）</string>
+    <string name="no_note">（没有备注）</string>
+    <string name="report_contents">里面有画面、声音、按过的键、存档等（%1$s）。除非你导出，否则不会离开这台设备。</string>
+    <string name="write_note">写备注</string>
+    <string name="note_hint">哪里不对劲</string>
+    <string name="note_of">备注：%1$s</string>
+    <string name="cant_save_note">无法保存备注</string>
+    <string name="delete_report">要删除 %1$s 的错误报告吗？</string>
+    <string name="export_report">导出错误报告</string>
+    <string name="export_public">导出公开版</string>
+    <string name="export_public_detail">用于放在 GitHub 的 issue 等任何人都能看到的地方。不包含游戏的画面、声音和文字。包含按过的键和输入的文字、存档、备注，以及应用和设备的信息</string>
+    <string name="export_full">导出详细版</string>
+    <string name="export_full_detail">还包含画面、声音和游戏内部的数值。游戏的美术和声音属于作者，所以请只在直接交给对方时使用，不要放在任何人都能看到的地方</string>
+    <string name="open_report_page">打开反馈页面</string>
+    <string name="open_report_page_detail">请把导出的公开版文件附在浏览器打开的页面上。那个页面的内容任何人都能看到</string>
+    <string name="exported_public">已导出公开版错误报告</string>
+    <string name="exported_report">已导出错误报告</string>
+    <string name="cant_export_because">无法导出：%1$s</string>
+
+    <!-- While a game is played, and its menu -->
+    <string name="back_again">再按一次“返回”打开菜单</string>
+    <string name="paused">已暂停</string>
+    <string name="back_to_game">回到游戏</string>
+    <string name="press_key">按一个键</string>
+    <string name="edit_buttons">编辑按键布局</string>
+    <string name="controller">手柄</string>
+    <string name="zoom">画面缩放</string>
+    <string name="clock">时钟</string>
+    <string name="save_report">保存错误报告</string>
+    <string name="quit_game">退出游戏</string>
+    <string name="game_stopped">游戏停止了</string>
+    <string name="cant_run_game">无法运行游戏</string>
+    <string name="report_was_saved">已保存错误报告（在游戏列表里长按这个游戏就能看到）。</string>
+    <string name="saving_report">正在保存错误报告…</string>
+    <string name="report_saved">已保存错误报告</string>
+    <string name="cant_save_report">无法保存错误报告：%1$s</string>
+    <string name="note_title">备注：哪里不对劲</string>
+    <string name="note_example">例如：Boss 的画面不正常</string>
+    <string name="note_saved">已保存备注</string>
+    <string name="windows_abort">中止</string>
+    <string name="windows_retry">重试</string>
+    <string name="windows_ignore">忽略</string>
+    <string name="windows_try_again">再试一次</string>
+    <string name="windows_continue">继续</string>
+
+    <!-- Where the clock is -->
+    <string name="clock_hidden">不显示</string>
+    <string name="top_right">右上</string>
+    <string name="top_left">左上</string>
+    <string name="top_centre">上方中央</string>
+    <string name="bottom_right">右下</string>
+    <string name="bottom_left">左下</string>
+
+    <!-- Zooming into the game's picture -->
+    <string name="zoom_hint">双指缩放，单指移动</string>
+    <string name="zoom_reset">还原</string>
+    <string name="zoom_fill">填满屏幕</string>
+
+    <!-- Editing the buttons on the screen -->
+    <string name="add_button">＋添加按键</string>
+    <string name="built_in_layout">默认布局</string>
+    <string name="for_all_games">保存到：所有游戏</string>
+    <string name="for_this_game">保存到：仅此游戏</string>
+    <string name="edit_hint_move">拖动可移动，双指可调整大小</string>
+    <string name="edit_hint_tap">点按可更改或删除</string>
+    <string name="key_for_new_button">新按钮对应的键</string>
+    <string name="button_settings">按钮设置</string>
+    <string name="key_is">键：%1$s（点按更改）</string>
+    <string name="size">大小</string>
+    <string name="remove_button">删除这个按钮</string>
+    <string name="pick_key">选择键</string>
+    <string name="cant_save_layout">无法保存按键布局</string>
+
+    <!-- Lists of keys -->
+    <string name="keys_button">键盘</string>
+    <string name="report_button">报告</string>
+    <string name="key_list">按键列表</string>
+    <string name="bug_report">错误报告</string>
+    <string name="open_key_list">打开按键列表</string>
+    <string name="keep_open">连续输入</string>
+    <string name="key_pressed">已按下 %1$s</string>
+
+    <!-- Game controllers -->
+    <string name="pad_first_time">按键的分配，以及反应慢时的设置，都在菜单（按两次“返回”）的“手柄”里</string>
+    <string name="pad_no_key">“%1$s”没有对应的键（可以在菜单的“手柄”里设置）</string>
+    <string name="pad_connected">已连接：%1$s</string>
+    <string name="pad_not_connected">没有连接手柄。请用 USB 或蓝牙连接到手机。</string>
+    <string name="pad_how">按下按钮，对应的一行会变色。点按某一行可以更改它发送的键。</string>
+    <string name="pad_reset">恢复默认</string>
+    <string name="pad_key_for">“%1$s”发送的键</string>
+    <string name="pad_no_key_short">无</string>
+    <string name="cant_save_keys">无法保存按键分配</string>
+    <string name="key_shift">Shift（跳跃）</string>
+    <string name="key_z">Z（射击）</string>
+    <string name="key_r">R（重来）</string>
+    <string name="key_f2">F2（回到标题）</string>
+    <string name="key_enter">Enter（确定）</string>
+    <string name="pad_arrow">十字键、左摇杆 %1$s</string>
+    <string name="pad_left_stick">按下左摇杆</string>
+    <string name="pad_right_stick">按下右摇杆</string>
+    <string name="pad_button">按钮 %1$d</string>
+    <string name="pad_capture">截图</string>
+    <string name="pad_touchpad">触摸板</string>
+    <string name="pad_view">视图</string>
+    <string name="pad_menu">菜单</string>
+    <string name="pad_name_and_place">%1$s（%2$s）</string>
+    <string name="pad_bottom">下</string>
+    <string name="pad_right">右</string>
+    <string name="pad_left">左</string>
+    <string name="pad_top">上</string>
+
+    <!-- Controllers that are slow over Bluetooth -->
+    <string name="awake">减少蓝牙延迟</string>
+    <string name="awake_text">为了省电，Android 会经常让蓝牙通信休息。有些手柄最长会休息 0.5 秒，这期间按下的按钮就会晚到。\n\n打开后，玩游戏时应用会不断向手柄发出很小的询问，让它没有机会休息。手机和手柄的电量会消耗得稍快一些。\n\n接下来 Android 会请求“附近的设备”权限。它只用来向手柄发出询问，不会用来查找其他设备，也不会用来获取位置。</string>
+    <string name="turn_on">打开</string>
+    <string name="awake_needs_permission">没有“附近的设备”权限，无法打开。可以在手机设置里本应用的“权限”中授予。</string>
+    <string name="awake_off">如果按钮反应慢，请打开</string>
+    <string name="awake_no_permission">没有“附近的设备”权限，所以没有生效</string>
+    <string name="awake_working">已生效。如果有时还是慢，请点按这里</string>
+    <string name="awake_trying">正在询问手柄…</string>
+    <string name="awake_failed">这个手柄不回应询问，所以无法使用</string>
+    <string name="awake_idle">已打开。现在没有连接需要它的手柄</string>
+    <string name="searches_title">如果有时还是慢</string>
+    <string name="searches_text">手机在查找附近的耳机等设备时，手柄的信号就得等待。应用无法阻止它，但在手机设置里关掉后，延迟会更少。\n\n设置 → 最上面的个人资料 → 所有服务 → 设备 → 关闭“扫描附近的设备”\n\n如果找不到，请在设置里搜索“附近”。不同的手机，名称和位置可能不同。\n\n关闭后，把新耳机等设备靠近手机时，就不会再出现配对提示。</string>
+</resources>

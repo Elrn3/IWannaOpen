@@ -1,0 +1,39 @@
+[package]
+name = "iwannaopen-android"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-2.0-only"
+publish = false
+description = "Native part of the Android app: runs OpenGMK and connects it to the Java UI"
+
+[lib]
+name = "iwannaopen"
+crate-type = ["cdylib"]
+path = "src/lib.rs"
+
+[dependencies]
+gm8emulator = { path = "../../OpenGMK/gm8emulator" }
+gm8exe = { path = "../../OpenGMK/gm8exe" }
+# Same sources and features as gm8emulator uses, so these resolve to the very same crates (the forks below)
+ramen = { git = "https://github.com/viriuwu/ramen", features = ["input", "parking-lot"] }
+udon = { git = "https://github.com/Adamcake/udon", features = ["serde-derives", "wav"] }
+iwannaopen-archive = { path = "../archive" }
+jni-sys = "0.3"  # MIT OR Apache-2.0 (used under MIT)
+libc = "0.2"
+
+# Local forks with Android support
+[patch."https://github.com/viriuwu/ramen"]
+ramen = { path = "../../forks/ramen" }
+
+[patch."https://github.com/Adamcake/udon"]
+udon = { path = "../../forks/udon" }
+
+[profile.release]
+codegen-units = 1
+opt-level = 3
+lto = "thin"
+strip = true
+
+# This crate is built on its own, not as part of the OpenGMK workspace; the archive reader is built with it
+[workspace]
+members = ["../archive"]

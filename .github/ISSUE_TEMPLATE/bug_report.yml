@@ -1,0 +1,51 @@
+name: バグの報告 / Bug report
+description: ゲームの動きがおかしい、止まる、始まらないなど / A game doesn't run, stops or behaves differently
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        この issue は**だれでも見られます**。ゲームは作者のものなので、ゲームのファイル、画面写真、動画、「くわしい版」のバグレポートは付けないでください。
+        代わりに、アプリで**「公開用に書き出す」**で作った ZIP を付けてもらえれば、同じ操作を再生して調べられます。
+
+        This issue is **public**. Games belong to their authors, so please don't attach game files, screenshots, videos or the full report. Attach the ZIP that the app makes with **“Export for everyone to see”** instead: with it, what you did can be played back here.
+  - type: input
+    id: game
+    attributes:
+      label: ゲームの名前とバージョン / Game and version
+      placeholder: "例 / e.g.: i wanna … ver1.2"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: そのゲームの作者の配布ページ / The author's page for the game
+      description: 同じゲームで確かめるために使います / Used to check with the same game
+      placeholder: https://
+  - type: textarea
+    id: what
+    attributes:
+      label: 何が起きたか、本当はどうなるはずか / What happened, and what should have happened
+      description: Windows で遊んだときとの違いがわかれば、それも書いてください / Say how it is on Windows, if you know
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: 公開用のバグレポート / Public bug report
+      description: |
+        ゲームの一覧でゲームを長押し → 「バグレポート」→ 保存したもの → 「書き出す」→「公開用に書き出す」。できた ZIP（名前に public と付く）を、この欄にドラッグするか、欄をタップして選んでください（25MB まで）。
+        Touch and hold the game in the list → “Bug reports” → your report → “Export” → “Export for everyone to see”. Drop the ZIP here, or tap this field to pick it (its name has “public” in it; up to 25 MB).
+  - type: input
+    id: device
+    attributes:
+      label: スマホの機種、Android とアプリのバージョン / Phone, Android and app version
+      description: バグレポートを付けたときは、書かなくて大丈夫です / Not needed with a bug report
+      placeholder: "例 / e.g.: Pixel 7, Android 17, IWannaOpen 0.1.0"
+  - type: checkboxes
+    id: public
+    attributes:
+      label: 確認 / Please confirm
+      options:
+        - label: ゲームのファイル、画面写真、「くわしい版」のレポートを付けていません / No game files, screenshots or full reports are attached
+          required: true

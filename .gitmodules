@@ -1,0 +1,12 @@
+[submodule "OpenGMK"]
+	path = OpenGMK
+	url = ../OpenGMK
+	branch = iwannaopen
+[submodule "forks/ramen"]
+	path = forks/ramen
+	url = ../ramen
+	branch = iwannaopen
+[submodule "forks/udon"]
+	path = forks/udon
+	url = ../udon
+	branch = iwannaopen

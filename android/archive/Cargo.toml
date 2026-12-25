@@ -1,0 +1,15 @@
+[package]
+name = "iwannaopen-archive"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-2.0-only"
+publish = false
+description = "Unpacks the ZIP, 7z and RAR archives games come in, for the Android app's import button"
+# Built as part of the native library's workspace, so both use the same locked versions of the crates below
+workspace = "../native"
+
+[dependencies]
+# All three are already in the app through OpenGMK
+crc32fast = "1"     # MIT OR Apache-2.0 (used under MIT)
+encoding_rs = "0.8" # (Apache-2.0 OR MIT) AND BSD-3-Clause (used under MIT and BSD-3-Clause)
+flate2 = "1"        # MIT OR Apache-2.0 (used under MIT); its default backend, miniz_oxide, is MIT OR Zlib OR Apache-2.0

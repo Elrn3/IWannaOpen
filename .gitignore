@@ -1,0 +1,11 @@
+# Games belong to their authors: never commit or publish them
+testgames/
+# Local test output
+results/
+# Downloaded build tools; the supersound.dll probe's sources are kept
+tools/*
+!tools/ssprobe/
+# Android build output and the local debug signing key
+android/build/
+android/native/target/
+android/debug.keystore

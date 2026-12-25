@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A "play" triangle over a row of spikes. The circle that's always visible has a radius of 33 around (54, 54). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFB938"
+        android:strokeColor="#FFB938"
+        android:strokeWidth="4"
+        android:strokeLineJoin="round"
+        android:pathData="M45,31 L45,55 L66,43 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,77 L39.33,63 L46.67,77 Z M46.67,77 L54,63 L61.33,77 Z M61.33,77 L68.67,63 L76,77 Z" />
+</vector>

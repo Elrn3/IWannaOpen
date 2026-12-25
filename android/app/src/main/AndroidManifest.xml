@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This package name is for test builds: published versions get the one in android/release.psd1. The version code follows
+     from the version: 10000 * 1 + 100 * 2 + 3 for 1.2.3 (see docs/releasing.md). -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="io.github.elrn3.iwannaopen.dev"
+    android:versionCode="100"
+    android:versionName="0.1.0">
+
+    <uses-feature android:glEsVersion="0x00030000" android:required="true" />
+
+    <!-- Only for game controllers that answer late over Bluetooth, and only asked for when the player turns that on (see
+         PadLink) -->
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30" />
+    <uses-feature android:name="android.hardware.bluetooth" android:required="false" />
+    <uses-feature android:name="android.hardware.gamepad" android:required="false" />
+
+    <application
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:localeConfig="@xml/locales_config"
+        android:allowBackup="false"
+        android:hasFragileUserData="true"
+        android:appCategory="game"
+        android:extractNativeLibs="false"
+        android:enableOnBackInvokedCallback="true"
+        android:theme="@android:style/Theme.Material.NoActionBar">
+
+        <activity
+            android:name="io.github.elrn3.iwannaopen.LauncherActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Each game runs in its own process, which ends with the game. Nothing that changes on the phone meanwhile, such
+             as its language, may start the activity anew, as the game would be gone. -->
+        <activity
+            android:name="io.github.elrn3.iwannaopen.GameActivity"
+            android:exported="false"
+            android:process=":game"
+            android:screenOrientation="sensorLandscape"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation|uiMode|density|fontScale|locale|layoutDirection"
+            android:theme="@android:style/Theme.Material.NoActionBar.Fullscreen" />
+    </application>
+</manifest>

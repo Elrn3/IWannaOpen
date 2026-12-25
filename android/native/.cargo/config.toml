@@ -1,0 +1,12 @@
+# Android builds (run through cargo-ndk, see ../build-apk.ps1)
+
+[env]
+# imgui (C++) is linked statically, so the app doesn't need to ship libc++_shared.so
+CXXSTDLIB = "c++_static"
+
+[target.aarch64-linux-android]
+# 16 KB page alignment is required by Google Play for apps targeting Android 15+
+rustflags = ["-C", "link-arg=-Wl,-z,max-page-size=16384", "-C", "link-arg=-lc++abi"]
+
+[target.x86_64-linux-android]
+rustflags = ["-C", "link-arg=-Wl,-z,max-page-size=16384", "-C", "link-arg=-lc++abi"]

@@ -1,0 +1,321 @@
+0	SS_Init
+# ===== Title.ogg stream=0
+load	Title.ogg	0
+1	SS_GetSoundLength	$h
+mute
+show	loaded
+1	SS_PlaySound	$h
+show	just played
+sleep	1000
+show	after 1s
+1	SS_PlaySound	$h
+show	right after 2nd play
+sleep	300
+1	SS_LoopSound	$h
+show	right after loop
+sleep	500
+show	loop +0.5s
+1	SS_LoopSound	$h
+show	right after 2nd loop
+sleep	500
+1	SS_PauseSound	$h
+show	paused
+sleep	400
+show	paused +0.4s
+1	SS_PauseSound	$h
+1	SS_ResumeSound	$h
+show	resumed
+sleep	300
+1	SS_ResumeSound	$h
+show	resume while playing
+1	SS_PauseSound	$h
+1	SS_PlaySound	$h
+show	play while paused
+sleep	300
+1	SS_PauseSound	$h
+1	SS_LoopSound	$h
+show	loop while paused
+sleep	300
+1	SS_StopSound	$h
+show	stopped
+1	SS_StopSound	$h
+1	SS_PauseSound	$h
+show	pause while stopped
+1	SS_ResumeSound	$h
+show	resume while stopped
+sleep	300
+show	resume while stopped +0.3s
+1	SS_StopSound	$h
+2	SS_SetSoundPosition	$h	176400
+show	pos set while stopped
+1	SS_PlaySound	$h
+show	play after pos set
+sleep	200
+2	SS_SetSoundPosition	$h	352800
+show	pos set while playing
+sleep	200
+show	pos set +0.2s
+2	SS_SetSoundPosition	$h	353
+show	unaligned pos
+2	SS_SetSoundPosition	$h	-5
+2	SS_SetSoundPosition	$h	999999999
+2	SS_SetSoundPosition	$h	16130056
+2	SS_SetSoundPosition	$h	16130052
+show	after edge positions
+1	SS_PauseSound	$h
+2	SS_SetSoundPosition	$h	1000000
+show	pos set while paused
+1	SS_ResumeSound	$h
+show	resumed after pos set while paused
+1	SS_StopSound	$h
+2	SS_SetSoundVol	$h	10000
+2	SS_SetSoundVol	$h	100
+2	SS_SetSoundVol	$h	-20000
+2	SS_SetSoundVol	$h	abc
+2	SS_SetSoundVol	$h	-2500.7
+2	SS_SetSoundVol	$h	0
+mute
+2	SS_SetSoundPan	$h	-10000
+1	SS_GetSoundPan	$h
+2	SS_SetSoundPan	$h	10000
+1	SS_GetSoundPan	$h
+2	SS_SetSoundPan	$h	20000
+1	SS_GetSoundPan	$h
+2	SS_SetSoundPan	$h	2500
+1	SS_GetSoundPan	$h
+2	SS_SetSoundPan	$h	abc
+1	SS_GetSoundPan	$h
+2	SS_SetSoundPan	$h	0
+1	SS_GetSoundPan	$h
+2	SS_SetSoundFreq	$h	22050
+1	SS_GetSoundFreq	$h
+2	SS_SetSoundFreq	$h	50
+1	SS_GetSoundFreq	$h
+2	SS_SetSoundFreq	$h	100
+1	SS_GetSoundFreq	$h
+2	SS_SetSoundFreq	$h	99
+1	SS_GetSoundFreq	$h
+2	SS_SetSoundFreq	$h	1000
+1	SS_GetSoundFreq	$h
+2	SS_SetSoundFreq	$h	300000
+1	SS_GetSoundFreq	$h
+2	SS_SetSoundFreq	$h	200000
+1	SS_GetSoundFreq	$h
+2	SS_SetSoundFreq	$h	100001
+1	SS_GetSoundFreq	$h
+2	SS_SetSoundFreq	$h	100000
+1	SS_GetSoundFreq	$h
+2	SS_SetSoundFreq	$h	abc
+1	SS_GetSoundFreq	$h
+2	SS_SetSoundFreq	$h	0
+1	SS_GetSoundFreq	$h
+1	SS_FreeSound	$h
+show	freed
+1	SS_FreeSound	$h
+# ===== Title.ogg stream=1
+load	Title.ogg	1
+1	SS_GetSoundLength	$h
+mute
+show	loaded
+1	SS_PlaySound	$h
+show	just played
+sleep	1000
+show	after 1s
+1	SS_PlaySound	$h
+show	right after 2nd play
+sleep	300
+1	SS_LoopSound	$h
+show	right after loop
+sleep	500
+show	loop +0.5s
+1	SS_LoopSound	$h
+show	right after 2nd loop
+sleep	500
+1	SS_PauseSound	$h
+show	paused
+sleep	400
+show	paused +0.4s
+1	SS_PauseSound	$h
+1	SS_ResumeSound	$h
+show	resumed
+sleep	300
+1	SS_ResumeSound	$h
+show	resume while playing
+1	SS_PauseSound	$h
+1	SS_PlaySound	$h
+show	play while paused
+sleep	300
+1	SS_PauseSound	$h
+1	SS_LoopSound	$h
+show	loop while paused
+sleep	300
+1	SS_StopSound	$h
+show	stopped
+1	SS_StopSound	$h
+1	SS_PauseSound	$h
+show	pause while stopped
+1	SS_ResumeSound	$h
+show	resume while stopped
+sleep	300
+show	resume while stopped +0.3s
+1	SS_StopSound	$h
+2	SS_SetSoundPosition	$h	176400
+show	pos set while stopped
+1	SS_PlaySound	$h
+show	play after pos set
+sleep	200
+2	SS_SetSoundPosition	$h	352800
+show	pos set while playing
+sleep	200
+show	pos set +0.2s
+2	SS_SetSoundPosition	$h	353
+show	unaligned pos
+2	SS_SetSoundPosition	$h	-5
+2	SS_SetSoundPosition	$h	999999999
+2	SS_SetSoundPosition	$h	16130056
+2	SS_SetSoundPosition	$h	16130052
+show	after edge positions
+1	SS_PauseSound	$h
+2	SS_SetSoundPosition	$h	1000000
+show	pos set while paused
+1	SS_ResumeSound	$h
+show	resumed after pos set while paused
+1	SS_StopSound	$h
+2	SS_SetSoundVol	$h	10000
+2	SS_SetSoundVol	$h	100
+2	SS_SetSoundVol	$h	-20000
+2	SS_SetSoundVol	$h	abc
+2	SS_SetSoundVol	$h	-2500.7
+2	SS_SetSoundVol	$h	0
+mute
+2	SS_SetSoundPan	$h	-10000
+1	SS_GetSoundPan	$h
+2	SS_SetSoundPan	$h	10000
+1	SS_GetSoundPan	$h
+2	SS_SetSoundPan	$h	20000
+1	SS_GetSoundPan	$h
+2	SS_SetSoundPan	$h	2500
+1	SS_GetSoundPan	$h
+2	SS_SetSoundPan	$h	abc
+1	SS_GetSoundPan	$h
+2	SS_SetSoundPan	$h	0
+1	SS_GetSoundPan	$h
+2	SS_SetSoundFreq	$h	22050
+1	SS_GetSoundFreq	$h
+2	SS_SetSoundFreq	$h	50
+1	SS_GetSoundFreq	$h
+2	SS_SetSoundFreq	$h	100
+1	SS_GetSoundFreq	$h
+2	SS_SetSoundFreq	$h	99
+1	SS_GetSoundFreq	$h
+2	SS_SetSoundFreq	$h	1000
+1	SS_GetSoundFreq	$h
+2	SS_SetSoundFreq	$h	300000
+1	SS_GetSoundFreq	$h
+2	SS_SetSoundFreq	$h	200000
+1	SS_GetSoundFreq	$h
+2	SS_SetSoundFreq	$h	100001
+1	SS_GetSoundFreq	$h
+2	SS_SetSoundFreq	$h	100000
+1	SS_GetSoundFreq	$h
+2	SS_SetSoundFreq	$h	abc
+1	SS_GetSoundFreq	$h
+2	SS_SetSoundFreq	$h	0
+1	SS_GetSoundFreq	$h
+1	SS_FreeSound	$h
+show	freed
+1	SS_FreeSound	$h
+# ===== Death.ogg plays to its end
+load	Death.ogg	0
+mute
+1	SS_GetSoundLength	$h
+1	SS_PlaySound	$h
+sleep	200
+show	t=200ms
+sleep	200
+show	t=400ms
+sleep	200
+show	t=600ms
+sleep	200
+show	t=800ms
+sleep	200
+show	t=1000ms
+sleep	200
+show	t=1200ms
+sleep	200
+show	t=1400ms
+sleep	200
+show	t=1600ms
+sleep	200
+show	t=1800ms
+sleep	200
+show	t=2000ms
+sleep	200
+show	t=2200ms
+sleep	200
+show	t=2400ms
+sleep	200
+show	t=2600ms
+sleep	200
+show	t=2800ms
+sleep	200
+show	t=3000ms
+sleep	200
+show	t=3200ms
+1	SS_ResumeSound	$h
+show	resume after end
+sleep	300
+show	resume after end +0.3s
+1	SS_StopSound	$h
+1	SS_LoopSound	$h
+sleep	250
+show	loop t=250ms
+sleep	250
+show	loop t=500ms
+sleep	250
+show	loop t=750ms
+sleep	250
+show	loop t=1000ms
+sleep	250
+show	loop t=1250ms
+sleep	250
+show	loop t=1500ms
+sleep	250
+show	loop t=1750ms
+sleep	250
+show	loop t=2000ms
+sleep	250
+show	loop t=2250ms
+sleep	250
+show	loop t=2500ms
+sleep	250
+show	loop t=2750ms
+sleep	250
+show	loop t=3000ms
+1	SS_StopSound	$h
+save
+load	Death.ogg	0
+# ===== invalid handle 12345
+1	SS_PlaySound	12345
+1	SS_LoopSound	12345
+1	SS_StopSound	12345
+1	SS_PauseSound	12345
+1	SS_ResumeSound	12345
+1	SS_FreeSound	12345
+1	SS_GetSoundPan	12345
+1	SS_GetSoundFreq	12345
+1	SS_GetSoundLength	12345
+1	SS_GetSoundPosition	12345
+1	SS_IsSoundLooping	12345
+1	SS_IsSoundPaused	12345
+2	SS_SetSoundVol	12345	0
+2	SS_SetSoundPan	12345	0
+2	SS_SetSoundFreq	12345	0
+2	SS_SetSoundPosition	12345	0
+# ===== unload / init
+0	SS_Init
+1	SS_IsSoundPlaying	$s
+0	SS_Unload
+1	SS_IsSoundPlaying	$s
+0	SS_Init
+1	SS_IsSoundPlaying	$s

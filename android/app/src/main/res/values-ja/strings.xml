@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 日本語。それぞれの文の説明は、../values/strings.xml（英語）にあります -->
+<resources>
+    <string name="language">ja</string>
+    <string name="list_separator">、</string>
+
+    <!-- Buttons and short words used everywhere -->
+    <string name="ok">OK</string>
+    <string name="cancel">キャンセル</string>
+    <string name="close">閉じる</string>
+    <string name="yes">はい</string>
+    <string name="no">いいえ</string>
+    <string name="save">保存</string>
+    <string name="add">追加</string>
+    <string name="delete">削除</string>
+    <string name="done">完了</string>
+    <string name="open_settings">設定を開く</string>
+    <string name="stopped">やめました</string>
+    <string name="try_again">もう一度やり直してください</string>
+
+    <!-- The list of games -->
+    <string name="looking_for_games">ゲームを探しています…</string>
+    <string name="checking_sizes">ゲームのサイズを調べています…</string>
+    <string name="no_games">ゲームがありません。「ゲームを読み込む」から、ダウンロードしたゲームのZIP・7z・RARファイルを選んでください。\n\n前の端末から移すときは、「⋮」→「データの引き継ぎ」を使ってください。</string>
+    <string name="no_untagged_games">タグの付いていないゲームはありません</string>
+    <string name="no_tagged_games">タグ「%1$s」のゲームはありません</string>
+    <string name="list_hint">タップで開始、長押しでreadme・タグ・セーブデータ・削除</string>
+    <string name="add_game">ゲームを読み込む（ZIP・7z・RAR）</string>
+    <string name="please_wait">お待ちください…</string>
+    <string name="stopping">やめています…</string>
+    <string name="working">%1$s…</string>
+    <string name="working_percent">%1$s（%2$d%%）</string>
+    <string name="busy">%1$s…\n終わってから、もう一度やり直してください</string>
+    <string name="sort_by">並べ替え</string>
+    <string name="sort_name">名前順</string>
+    <string name="sort_newest">追加日が新しい順</string>
+    <string name="sort_oldest">追加日が古い順</string>
+    <string name="sort_played">最近遊んだ順</string>
+    <string name="sort_largest">サイズが大きい順</string>
+    <string name="sort_smallest">サイズが小さい順</string>
+    <string name="tag_all">タグ：すべて</string>
+    <string name="tag_none">タグ：なし</string>
+    <string name="tag_is">タグ：%1$s</string>
+    <string name="show_games">表示するゲーム</string>
+    <string name="show_games_no_tags">表示するゲーム（タグは長押しで付けられます）</string>
+    <string name="all_games">すべてのゲーム</string>
+    <string name="games_without_tags">タグの付いていないゲーム</string>
+    <string name="games_with_tag">タグ「%1$s」</string>
+    <string name="added_on">追加: %1$s</string>
+    <string name="last_played">最後に遊んだ日: %1$s</string>
+    <string name="not_played">まだ遊んでいません</string>
+    <string name="tags_are">タグ: %1$s</string>
+    <string name="more_options">そのほか</string>
+    <string name="controllers">コントローラー</string>
+    <string name="transfer">データの引き継ぎ</string>
+    <string name="app_language">言語（Language）</string>
+    <string name="about">このアプリについて</string>
+
+    <!-- What was found in a game's folder -->
+    <string name="no_exe">exeファイルが入っていません</string>
+    <string name="no_playable_game">このアプリで遊べるゲームが見つかりません</string>
+    <string name="packed_exe">自己解凍形式の exe です。タップして中身を取り出してください</string>
+    <string name="unplayable_cpu">GameMaker の YYC で、別の種類の CPU 用に作られたゲームのため、遊べません</string>
+    <string name="unplayable_new">GameMaker Studio 2 以降で作られたゲームのため、まだ遊べません</string>
+    <string name="unplayable_old">古い GameMaker: Studio で作られたゲームのため、まだ遊べません</string>
+    <string name="no_game_here">このフォルダには、このアプリで遊べるゲームが見つかりませんでした。まだ対応していない作り方のゲームかもしれません。</string>
+
+    <!-- The menu of a game, its readme and its tags -->
+    <string name="read_readme">readmeを読む</string>
+    <string name="set_tags">タグを付ける</string>
+    <string name="saves">セーブデータ</string>
+    <string name="bug_reports">バグレポート（%1$d件）</string>
+    <string name="no_readme">readmeが見つかりません</string>
+    <string name="cant_read_readme">readmeを読めません: %1$s</string>
+    <string name="new_tag">新しいタグ</string>
+    <string name="no_tags_yet">まだタグがありません。「新しいタグ」で作れます。\n\n例: クリア済み、プレイ中、難しい</string>
+    <string name="tag_example">例: クリア済み</string>
+    <string name="delete_game">「%1$s」を削除しますか？\nこのゲームのセーブデータも消えます。</string>
+    <string name="delete_game_and_reports">「%1$s」を削除しますか？\nこのゲームのセーブデータとバグレポート（%2$d件）も消えます。</string>
+    <string name="cant_delete">削除できませんでした</string>
+
+    <!-- Adding and unpacking games -->
+    <string name="adding">読み込み中: %1$s</string>
+    <string name="stop_adding">読み込みをやめる</string>
+    <string name="stopped_adding">読み込みをやめました</string>
+    <string name="added">読み込みました: %1$s</string>
+    <string name="cant_add">読み込めませんでした: %1$s</string>
+    <string name="unpack">取り出す</string>
+    <string name="unpack_message">「%1$s」は、ゲームのファイルをまとめた自己解凍形式の exe です。遊ぶには、まず中身を取り出します（%2$s）。\n\n取り出したファイルは、exe と同じ場所の「%3$s」フォルダに入ります。</string>
+    <string name="unpacking">取り出し中: %1$s</string>
+    <string name="stop_unpacking">取り出すのをやめる</string>
+    <string name="stopped_unpacking">取り出すのをやめました</string>
+    <string name="unpacked">取り出しました</string>
+    <string name="unpacked_name">取り出しました: %1$s</string>
+    <string name="unpacked_message">「%1$s」フォルダに取り出しました。\n\n元の exe（%2$s、%3$s）は、遊ぶのにはもう使いません。削除して容量を空けますか？</string>
+    <string name="keep">残す</string>
+    <string name="cant_unpack">取り出せませんでした: %1$s</string>
+    <string name="cant_read_exe">この exe の中身を読めませんでした</string>
+
+    <!-- Why something failed -->
+    <string name="file_cut_off">ファイルが途中で切れているか、壊れています</string>
+    <string name="file_not_found">ファイルが見つからないか、開けません</string>
+    <string name="cant_open">ファイルを開けません</string>
+    <string name="cant_read">読めません: %1$s</string>
+    <string name="storage_full">空き容量が足りません</string>
+    <string name="space_needed">空き容量が足りません（あと %1$s 必要です）。</string>
+    <string name="no_memory">メモリが足りません</string>
+    <string name="cant_make_folder">フォルダを作れません: %1$s</string>
+    <string name="cant_rename_folder">フォルダの名前を変えられませんでした</string>
+    <string name="cant_write">書き込めません: %1$s</string>
+    <string name="not_an_archive">ZIP・7z・RAR・自己解凍形式の exe ではないか、壊れています</string>
+    <string name="has_password">パスワード付きのファイルには対応していません</string>
+    <string name="in_parts">いくつかに分割されたファイルには対応していません</string>
+    <string name="unknown_compression">この圧縮形式には対応していません（%1$s）</string>
+    <string name="damaged">ファイルが壊れています</string>
+    <string name="damaged_detail">ファイルが壊れています（%1$s）</string>
+    <string name="empty_archive">中身が空です</string>
+
+    <!-- About this app -->
+    <string name="check_for_update">新しいバージョンを確認</string>
+    <string name="check_for_update_detail">ブラウザーで配布ページを開きます。新しいバージョンは、今のアプリに上書きして入れられます（ゲームやセーブデータはそのまま残ります）</string>
+    <string name="source_code">ソースコード</string>
+    <string name="source_code_detail">ブラウザーでこのアプリのページを開きます</string>
+    <string name="licences">ライセンス</string>
+    <string name="licences_detail">このアプリと、使っている部品のライセンスの全文です</string>
+    <string name="about_text">GameMaker 8、8.2、GameMaker: Studio 1.4 で作られた Windows のゲームを、Android で遊ぶためのアプリです。ゲームは入っていません。遊ぶゲームは、作者が配布している場所から自分で用意してください。\n\nGameMaker の開発元とは関係のない、非公式のアプリです。インターネットにはつながりません。\n\nOpenGMK をもとにした自由ソフトウェアで、GNU General Public License バージョン2 のもとで配布しています。だれでも使用・改変・再配布できますが、保証は一切ありません。</string>
+    <string name="no_browser">ブラウザーがありません: %1$s</string>
+
+    <!-- Transferring data to another device -->
+    <string name="transfer_text">セーブデータ、タグ、ボタン配置などを1つのファイルにして、ほかの端末に移せます。</string>
+    <string name="export_saves">セーブデータと設定を書き出す</string>
+    <string name="export_saves_detail">小さなファイルになります。ゲームの本体は入りません</string>
+    <string name="export_everything">ゲームも全部書き出す</string>
+    <string name="export_everything_detail">いまの一覧を、そのまま新しい端末に移せます</string>
+    <string name="import_file">ファイルを読み込む</string>
+    <string name="import_file_detail">上のどちらかで書き出したファイルを選びます</string>
+    <string name="checking_export">書き出すデータを調べています</string>
+    <string name="exporting">書き出し中</string>
+    <string name="stop_exporting">書き出しをやめる</string>
+    <string name="exported">書き出しました</string>
+    <string name="cant_export">書き出せませんでした</string>
+    <plurals name="export_everything_games">
+        <item quantity="other">ゲーム%1$d本（%2$s）と、セーブデータ、タグや時計などの設定を、1つのファイルにまとめます。</item>
+    </plurals>
+    <string name="export_everything_notes">時間がかかるので、終わるまでこのアプリを開いたままにしてください。\n\n自分の端末から端末へ移すためのものです。ゲームはそれぞれの作者のものなので、ほかの人には渡さないでください。</string>
+    <plurals name="export_saves_games">
+        <item quantity="other">ゲーム%1$d本のセーブデータ（%2$s）と、タグや時計などの設定を書き出します。</item>
+    </plurals>
+    <string name="export_settings_only">セーブデータのあるゲームはまだありません。タグや時計などの設定だけを書き出します。</string>
+    <string name="export_saves_notes">ゲームの本体は入りません。新しい端末では、先にゲームを読み込んでから、このファイルを読み込んでください。</string>
+    <string name="choose_place">保存先を選ぶ</string>
+    <string name="file_of_everything">IWannaOpen ゲームも全部 %1$s.zip</string>
+    <string name="file_of_saves">IWannaOpen セーブデータ %1$s.zip</string>
+    <string name="file_of_game_saves">%1$s セーブデータ %2$s.zip</string>
+
+    <!-- Importing what was exported -->
+    <string name="checking_file">ファイルを調べています</string>
+    <string name="importing">読み込み中</string>
+    <string name="stop_importing">読み込みをやめる</string>
+    <string name="imported">読み込みました</string>
+    <string name="cant_import">読み込めませんでした</string>
+    <string name="not_our_file">このアプリで書き出したデータのファイルではありません。\n\nゲームの ZIP などは、「ゲームを読み込む」から選んでください。</string>
+    <string name="newer_version">新しい版のアプリで書き出したファイルです。このアプリを更新してから読み込んでください。</string>
+    <string name="missing_end">ファイルが途中で切れています（%1$s）。書き出しからやり直してください。</string>
+    <string name="import_title">データを読み込む</string>
+    <string name="import_button">読み込む</string>
+    <string name="exported_on">%1$s に書き出したデータです。</string>
+    <string name="import_new_games">■ 追加するゲーム：%1$d本（%2$s）\n%3$s</string>
+    <string name="import_saves_for">■ セーブデータを入れるゲーム：%1$d本\n%2$s</string>
+    <string name="import_missing">■ この端末にない（またはバージョンの違う）ゲーム：%1$d本\n%2$s\n先にこのゲームを読み込んでから、もう一度このファイルを読み込むと、セーブデータが入ります。バージョンだけが違うときは、ゲームを長押しして「セーブデータ」→「読み込む」でこのファイルを選んでください。</string>
+    <string name="import_differing">■ この端末にもファイルにも、違うセーブデータがあるゲーム：%1$d本</string>
+    <string name="newer_in_file">ファイルのほうが新しい：%1$s</string>
+    <string name="newer_here">この端末のほうが新しい：%1$s</string>
+    <string name="use_newer">新しいほうを使う</string>
+    <string name="use_file">ファイルのほうを使う</string>
+    <string name="use_here">この端末のほうを残す</string>
+    <string name="import_nothing_new">この端末のセーブデータは、このファイルと同じです。</string>
+    <string name="import_settings">並べ替え、時計、全ゲーム共通のボタン配置、コントローラーの割り当ても読み込む</string>
+    <string name="and_more">%1$s ほか%2$d本</string>
+    <plurals name="games_added">
+        <item quantity="other">ゲームを%1$d本追加しました。</item>
+    </plurals>
+    <plurals name="saves_imported">
+        <item quantity="other">ゲーム%1$d本のセーブデータを読み込みました。</item>
+    </plurals>
+    <string name="saves_replaced">置きかえたセーブデータ（%1$d本）は、ゲームを長押しして「セーブデータ」を選ぶと、元に戻せます。</string>
+    <string name="settings_imported">タグなどの設定を読み込みました。</string>
+
+    <!-- The saves of one game -->
+    <string name="checking_saves">セーブデータを調べています</string>
+    <string name="cant_read_saves">セーブデータを読めませんでした</string>
+    <string name="saves_of">セーブデータ：%1$s</string>
+    <string name="no_saves">このゲームのセーブデータは、まだありません。</string>
+    <string name="save_files">ファイル：%1$d個（%2$s）\n最後の保存：%3$s</string>
+    <string name="registry_values">レジストリの値：%1$d個</string>
+    <string name="export_button">書き出す</string>
+    <string name="export_game_detail">1つのファイルにします。ほかの端末で読み込んだり、控えとして取っておいたりできます</string>
+    <string name="import_game_detail">このアプリで書き出したファイルか、Windows で遊んだときのセーブファイル（いくつでも）を選びます</string>
+    <string name="undo_import">読み込む前に戻す</string>
+    <string name="undo_import_detail">%1$s に読み込む前のセーブデータに戻します</string>
+    <string name="undo_import_confirm">「%1$s」のセーブデータを、%2$s に読み込む前のものに戻しますか？\n\nいまのセーブデータは取っておくので、もう一度戻すこともできます。</string>
+    <string name="redo_import">もう一度戻す</string>
+    <string name="redo_import_detail">%1$s に戻す前のセーブデータに戻します</string>
+    <string name="redo_import_confirm">「%1$s」のセーブデータを、%2$s に戻す前のものに戻しますか？\n\nいまのセーブデータは取っておくので、もう一度戻すこともできます。</string>
+    <string name="go_back">戻す</string>
+    <string name="going_back">セーブデータを戻しています</string>
+    <string name="went_back">戻しました</string>
+    <string name="cant_go_back">戻せませんでした</string>
+    <string name="cant_keep_saves">いまのセーブデータを取っておけませんでした</string>
+    <string name="cant_read_kept_saves">取っておいたセーブデータを読めません</string>
+    <string name="game_not_found">ゲームが見つかりません</string>
+    <string name="current_saves_kept">いまのセーブデータは取っておくので、あとで「読み込む前に戻す」で戻せます。</string>
+    <string name="no_saves_in_file">このファイルには、「%1$s」のセーブデータが入っていません。</string>
+    <string name="other_exe">注意：このファイルのセーブデータは、このゲームとは exe の違う「%1$s」のものです。別のゲームか、別のバージョンかもしれません。</string>
+    <string name="saves_in_file">読み込むセーブデータ：%2$d個、最後の保存 %1$s</string>
+    <string name="saves_in_file_exported">読み込むセーブデータ：%1$s に書き出したもの</string>
+    <string name="saves_here">この端末のセーブデータ：最後の保存 %1$s</string>
+    <string name="import_saves_title">セーブデータを読み込む</string>
+    <string name="imported_saves">セーブデータを読み込みました</string>
+    <string name="loose_files">「%1$s」のフォルダに、次のファイルを入れます。</string>
+    <string name="loose_replaces">・%1$s（いまのものと置きかえ）</string>
+    <string name="loose_new">・%1$s（新しく追加）</string>
+    <string name="loose_refused">次のファイルはセーブデータではなさそうなので、入れません：\n%1$s\n（ZIP などにまとめてある場合は、中のセーブファイルを取り出してから選んでください）</string>
+
+    <!-- Bug reports -->
+    <string name="reports_of">バグレポート：%1$s</string>
+    <string name="report_of_error">（エラーで止まったとき）</string>
+    <string name="no_note">（メモはありません）</string>
+    <string name="report_contents">画面、音、押したキー、セーブデータなどが入っています（%1$s）。書き出すまで、この端末の外には出ません。</string>
+    <string name="write_note">メモを書く</string>
+    <string name="note_hint">何が変だったか</string>
+    <string name="note_of">メモ：%1$s</string>
+    <string name="cant_save_note">メモを保存できませんでした</string>
+    <string name="delete_report">%1$s のバグレポートを削除しますか？</string>
+    <string name="export_report">バグレポートを書き出す</string>
+    <string name="export_public">公開用に書き出す</string>
+    <string name="export_public_detail">GitHub の issue など、だれでも見られる場所に載せるときに使います。ゲームの画面・音・文章は入りません。入るのは、押したキーと入力した文字、セーブデータ、メモ、アプリと端末の情報です</string>
+    <string name="export_full">くわしい版を書き出す</string>
+    <string name="export_full_detail">画面、音、ゲームの中の値も入ります。ゲームの絵や音は作者のものなので、直接渡すときだけ使い、だれでも見られる場所には載せないでください</string>
+    <string name="open_report_page">報告のページを開く</string>
+    <string name="open_report_page_detail">公開用に書き出したファイルを、ブラウザーで開くページに添付してください。ページの内容は、だれでも見られます</string>
+    <string name="exported_public">公開用のバグレポートを書き出しました</string>
+    <string name="exported_report">バグレポートを書き出しました</string>
+    <string name="cant_export_because">書き出せませんでした: %1$s</string>
+
+    <!-- While a game is played, and its menu -->
+    <string name="back_again">もう一度「戻る」でメニューを開きます</string>
+    <string name="paused">一時停止中</string>
+    <string name="back_to_game">ゲームに戻る</string>
+    <string name="press_key">キーを押す</string>
+    <string name="edit_buttons">ボタン配置を編集</string>
+    <string name="controller">コントローラー</string>
+    <string name="zoom">画面の拡大</string>
+    <string name="clock">時計</string>
+    <string name="save_report">バグレポートを保存</string>
+    <string name="quit_game">ゲームを終了</string>
+    <string name="game_stopped">ゲームが止まりました</string>
+    <string name="cant_run_game">ゲームを実行できませんでした</string>
+    <string name="report_was_saved">バグレポートを保存しました（ゲーム一覧でこのゲームを長押しすると見られます）。</string>
+    <string name="saving_report">バグレポートを保存しています…</string>
+    <string name="report_saved">バグレポートを保存しました</string>
+    <string name="cant_save_report">バグレポートを保存できませんでした: %1$s</string>
+    <string name="note_title">何が変だったかのメモ</string>
+    <string name="note_example">例: ボスの画面がおかしい</string>
+    <string name="note_saved">メモを保存しました</string>
+    <string name="windows_abort">中止</string>
+    <string name="windows_retry">再試行</string>
+    <string name="windows_ignore">無視</string>
+    <string name="windows_try_again">再実行</string>
+    <string name="windows_continue">続行</string>
+
+    <!-- Where the clock is -->
+    <string name="clock_hidden">表示しない</string>
+    <string name="top_right">右上</string>
+    <string name="top_left">左上</string>
+    <string name="top_centre">上の中央</string>
+    <string name="bottom_right">右下</string>
+    <string name="bottom_left">左下</string>
+
+    <!-- Zooming into the game's picture -->
+    <string name="zoom_hint">2本の指で拡大・縮小、1本の指で動かせます</string>
+    <string name="zoom_reset">元に戻す</string>
+    <string name="zoom_fill">画面いっぱい</string>
+
+    <!-- Editing the buttons on the screen -->
+    <string name="add_button">＋ボタン追加</string>
+    <string name="built_in_layout">初期配置</string>
+    <string name="for_all_games">保存先: 全ゲーム共通</string>
+    <string name="for_this_game">保存先: このゲームだけ</string>
+    <string name="edit_hint_move">ドラッグで移動・2本指で大きさを変更</string>
+    <string name="edit_hint_tap">タップでキーの変更・削除</string>
+    <string name="key_for_new_button">追加するボタンのキー</string>
+    <string name="button_settings">ボタンの設定</string>
+    <string name="key_is">キー: %1$s（タップで変更）</string>
+    <string name="size">大きさ</string>
+    <string name="remove_button">このボタンを削除</string>
+    <string name="pick_key">キーを選ぶ</string>
+    <string name="cant_save_layout">ボタン配置を保存できませんでした</string>
+
+    <!-- Lists of keys -->
+    <string name="keys_button">キー</string>
+    <string name="report_button">報告</string>
+    <string name="key_list">キー一覧</string>
+    <string name="bug_report">バグ報告</string>
+    <string name="open_key_list">キー一覧を開く</string>
+    <string name="keep_open">続けて入力</string>
+    <string name="key_pressed">%1$s を押しました</string>
+
+    <!-- Game controllers -->
+    <string name="pad_first_time">ボタンの割り当てと、遅れるときの設定は、メニュー（「戻る」を2回）の「コントローラー」にあります</string>
+    <string name="pad_no_key">「%1$s」にはキーがありません（メニューの「コントローラー」で決められます）</string>
+    <string name="pad_connected">つながっているもの: %1$s</string>
+    <string name="pad_not_connected">コントローラーはつながっていません。USB か Bluetooth でスマホにつないでください。</string>
+    <string name="pad_how">ボタンを押すと、その行に色が付きます。行をタップすると、送るキーを変えられます。</string>
+    <string name="pad_reset">初期設定に戻す</string>
+    <string name="pad_key_for">「%1$s」で送るキー</string>
+    <string name="pad_no_key_short">なし</string>
+    <string name="cant_save_keys">割り当てを保存できませんでした</string>
+    <string name="key_shift">Shift（ジャンプ）</string>
+    <string name="key_z">Z（ショット）</string>
+    <string name="key_r">R（やり直し）</string>
+    <string name="key_f2">F2（タイトルへ）</string>
+    <string name="key_enter">Enter（決定）</string>
+    <string name="pad_arrow">十字キー・左スティック %1$s</string>
+    <string name="pad_left_stick">左スティックを押す</string>
+    <string name="pad_right_stick">右スティックを押す</string>
+    <string name="pad_button">ボタン%1$d</string>
+    <string name="pad_capture">キャプチャー</string>
+    <string name="pad_touchpad">タッチパッド</string>
+    <string name="pad_view">ビュー</string>
+    <string name="pad_menu">メニュー</string>
+    <string name="pad_name_and_place">%1$s（%2$s）</string>
+    <string name="pad_bottom">下</string>
+    <string name="pad_right">右</string>
+    <string name="pad_left">左</string>
+    <string name="pad_top">上</string>
+
+    <!-- Controllers that are slow over Bluetooth -->
+    <string name="awake">Bluetooth の遅れを減らす</string>
+    <string name="awake_text">Android は電池を長持ちさせるために、Bluetooth の通信をこまめに休みます。コントローラーによっては最大0.5秒も休むので、そのあいだに押したボタンが遅れて届きます。\n\nこれをオンにすると、ゲームで遊んでいるあいだ、コントローラーに小さな問い合わせを続けて、休ませないようにします。スマホとコントローラーの電池は、少し早く減ります。\n\nこのあと Android が「付近のデバイス」の許可を求めます。コントローラーへの問い合わせだけに使い、ほかの機器を探したり、場所を調べたりはしません。</string>
+    <string name="turn_on">オンにする</string>
+    <string name="awake_needs_permission">「付近のデバイス」の許可がないので、オンにできません。許可は、スマホの設定の、このアプリの「権限」でできます。</string>
+    <string name="awake_off">ボタンが遅れて届くときは、オンにしてください</string>
+    <string name="awake_no_permission">「付近のデバイス」の許可がないので、働いていません</string>
+    <string name="awake_working">働いています。まだときどき遅れるときは、ここをタップしてください</string>
+    <string name="awake_trying">コントローラーに問い合わせています…</string>
+    <string name="awake_failed">このコントローラーは問い合わせに答えないので、使えません</string>
+    <string name="awake_idle">オンです。これが要るコントローラーは、いまつながっていません</string>
+    <string name="searches_title">まだときどき遅れるときは</string>
+    <string name="searches_text">スマホが近くのイヤホンなどを探しているあいだは、コントローラーの信号が待たされます。アプリからは止められませんが、スマホの設定で止めると、遅れがもっと減ります。\n\n設定 → 一番上のプロフィール → すべてのサービス → デバイス → 「付近のデバイスのスキャン」をオフ\n\n見つからないときは、設定の検索で「付近のデバイス」と打ってください。機種によって、名前や場所が違うことがあります。\n\nオフにすると、新しいイヤホンなどを近づけたときに、ペア設定の案内が出なくなります。</string>
+</resources>

@@ -1,0 +1,35 @@
+0	SS_Init
+load	Death.ogg	0
+mute
+2	SS_SetSoundPan	$h	2500.7
+1	SS_GetSoundPan	$h
+2	SS_SetSoundPan	$h	2500.50
+1	SS_GetSoundPan	$h
+2	SS_SetSoundPan	$h	-2500.50
+1	SS_GetSoundPan	$h
+2	SS_SetSoundPan	$h	 300
+1	SS_GetSoundPan	$h
+2	SS_SetSoundPan	$h	300 
+1	SS_GetSoundPan	$h
+2	SS_SetSoundPan	$h	12abc
+1	SS_GetSoundPan	$h
+2	SS_SetSoundPan	$h	1e3
+1	SS_GetSoundPan	$h
+2	SS_SetSoundPan	$h	+700
+1	SS_GetSoundPan	$h
+2	SS_SetSoundPan	$h	0x10
+1	SS_GetSoundPan	$h
+2	SS_SetSoundPan	$h	-0
+1	SS_GetSoundPan	$h
+2	SS_SetSoundFreq	$h	22050.5
+1	SS_GetSoundFreq	$h
+2	SS_SetSoundFreq	$h	22050.99
+1	SS_GetSoundFreq	$h
+2	SS_SetSoundFreq	$h	8000abc
+1	SS_GetSoundFreq	$h
+2	SS_SetSoundPosition	$h	1000.5
+1	SS_GetSoundPosition	$h
+2	SS_SetSoundPosition	$h	2000.50
+1	SS_GetSoundPosition	$h
+1	SS_IsSoundPlaying	 $h
+1	SS_IsSoundPlaying	$h.0

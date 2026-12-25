@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The app's texts in English, which are also shown on phones set to a language the app doesn't have. The other languages
+     are in the folders next to this one, under the same names (see CONTRIBUTING.md).
+
+     %1$s, %2$d and so on stand for something that's put in, and \n starts a new line. A comment says what's put in where
+     it isn't clear. Names of buttons in “…” have to be the same as on the button itself: scripts/test-java.ps1 checks
+     that, and that no text is missing. -->
+<resources>
+    <!-- Set by the build script, and the same in every language -->
+    <string name="app_name" translatable="false">IWannaOpen</string>
+    <!-- The project's page, which the app opens for new versions, the source code and bug reports: ProjectPage in
+         android/release.psd1. Without it, the app has no buttons for those. -->
+    <string name="project_page" translatable="false"></string>
+    <!-- The commits the app was built from -->
+    <string name="commits" translatable="false"></string>
+
+    <!-- The language of this file, for dates and for sorting names -->
+    <string name="language">en</string>
+    <!-- Goes between the names in a list -->
+    <string name="list_separator">", "</string>
+
+    <!-- Buttons and short words used everywhere -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="save">Save</string>
+    <string name="add">Add</string>
+    <string name="delete">Delete</string>
+    <string name="done">Done</string>
+    <string name="open_settings">Open settings</string>
+    <string name="stopped">Stopped</string>
+    <string name="try_again">Please try again</string>
+
+    <!-- The list of games -->
+    <string name="looking_for_games">Looking for games…</string>
+    <string name="checking_sizes">Checking how large the games are…</string>
+    <string name="no_games">There are no games yet. Tap “Add a game” and pick the ZIP, 7z or RAR file of a game that you downloaded.\n\nTo take everything over from another device, use “⋮” → “Transfer data”.</string>
+    <string name="no_untagged_games">There are no games without tags</string>
+    <string name="no_tagged_games">There are no games with the tag “%1$s”</string>
+    <string name="list_hint">Tap to play. Touch and hold for the readme, tags, saves and deleting.</string>
+    <string name="add_game">Add a game (ZIP, 7z, RAR)</string>
+    <string name="please_wait">Please wait…</string>
+    <string name="stopping">Stopping…</string>
+    <!-- %1$s: what the app is doing, such as "Exporting" -->
+    <string name="working">%1$s…</string>
+    <string name="working_percent">%1$s (%2$d%%)</string>
+    <string name="busy">%1$s…\nPlease try again once that’s done</string>
+    <string name="sort_by">Sort by</string>
+    <string name="sort_name">Name</string>
+    <string name="sort_newest">Newest first</string>
+    <string name="sort_oldest">Oldest first</string>
+    <string name="sort_played">Recently played</string>
+    <string name="sort_largest">Largest first</string>
+    <string name="sort_smallest">Smallest first</string>
+    <!-- On a button half as wide as the screen: the games with which tag the list shows -->
+    <string name="tag_all">Tag: all</string>
+    <string name="tag_none">Tag: none</string>
+    <string name="tag_is">Tag: %1$s</string>
+    <string name="show_games">Show</string>
+    <string name="show_games_no_tags">Show (touch and hold a game to give it tags)</string>
+    <string name="all_games">All games</string>
+    <string name="games_without_tags">Games without tags</string>
+    <string name="games_with_tag">Tag “%1$s”</string>
+    <!-- %1$s: a date -->
+    <string name="added_on">Added: %1$s</string>
+    <string name="last_played">Last played: %1$s</string>
+    <string name="not_played">Not played yet</string>
+    <!-- %1$s: the tags of a game, or the name of the game whose tags are chosen -->
+    <string name="tags_are">Tags: %1$s</string>
+    <string name="more_options">More options</string>
+    <string name="controllers">Controllers</string>
+    <string name="transfer">Transfer data</string>
+    <string name="app_language">Language</string>
+    <string name="about">About this app</string>
+
+    <!-- What was found in a game's folder. Shown under its name -->
+    <string name="no_exe">There’s no exe file in it</string>
+    <string name="no_playable_game">No game that this app can play was found</string>
+    <string name="packed_exe">Self-extracting exe. Tap to unpack it</string>
+    <string name="unplayable_cpu">Made with GameMaker’s YYC for another kind of processor, so it can’t be played</string>
+    <string name="unplayable_new">Made with GameMaker Studio 2 or later, so it can’t be played yet</string>
+    <string name="unplayable_old">Made with an early GameMaker: Studio, so it can’t be played yet</string>
+    <string name="no_game_here">No game that this app can play was found in this folder. It may have been made in a way that isn’t supported yet.</string>
+
+    <!-- The menu of a game that's touched and held, its readme and its tags -->
+    <string name="read_readme">Read the readme</string>
+    <string name="set_tags">Set tags</string>
+    <string name="saves">Saves</string>
+    <string name="bug_reports">Bug reports (%1$d)</string>
+    <string name="no_readme">There’s no readme</string>
+    <string name="cant_read_readme">Couldn’t read the readme: %1$s</string>
+    <string name="new_tag">New tag</string>
+    <string name="no_tags_yet">There are no tags yet. You can make one with “New tag”.\n\nExamples: cleared, playing, hard</string>
+    <string name="tag_example">Example: cleared</string>
+    <string name="delete_game">Delete “%1$s”?\nIts saves will be gone too.</string>
+    <string name="delete_game_and_reports">Delete “%1$s”?\nIts saves and bug reports (%2$d) will be gone too.</string>
+    <string name="cant_delete">Couldn’t delete it</string>
+
+    <!-- Adding a game, and unpacking one that is a self-extracting exe. %1$s: its name, or why it failed -->
+    <string name="adding">Adding: %1$s</string>
+    <string name="stop_adding">Stop adding</string>
+    <string name="stopped_adding">Stopped adding the game</string>
+    <string name="added">Added: %1$s</string>
+    <string name="cant_add">Couldn’t add it: %1$s</string>
+    <string name="unpack">Unpack</string>
+    <!-- %1$s: the exe, %2$s: how large its contents are, %3$s: a folder -->
+    <string name="unpack_message">“%1$s” is a self-extracting exe with the files of a game in it. They have to be unpacked before you can play (%2$s).\n\nThe files go into the folder “%3$s”, next to the exe.</string>
+    <string name="unpacking">Unpacking: %1$s</string>
+    <string name="stop_unpacking">Stop unpacking</string>
+    <string name="stopped_unpacking">Stopped unpacking</string>
+    <string name="unpacked">Unpacked</string>
+    <string name="unpacked_name">Unpacked: %1$s</string>
+    <!-- %1$s: the folder, %2$s: the exe, %3$s: how large that is -->
+    <string name="unpacked_message">The files are in the folder “%1$s”.\n\nThe original exe (%2$s, %3$s) isn’t needed any more to play. Delete it to free up space?</string>
+    <string name="keep">Keep</string>
+    <string name="cant_unpack">Couldn’t unpack it: %1$s</string>
+    <string name="cant_read_exe">Couldn’t read what’s in this exe</string>
+
+    <!-- Why something failed. Shown alone, or at the end of a text such as "Couldn't add it: ". A detail in brackets is in
+         English in every language. -->
+    <string name="file_cut_off">The file is damaged, or its end is missing</string>
+    <string name="file_not_found">The file wasn’t found, or can’t be opened</string>
+    <string name="cant_open">The file can’t be opened</string>
+    <string name="cant_read">Couldn’t read it: %1$s</string>
+    <string name="storage_full">There isn’t enough free space</string>
+    <string name="space_needed">There isn’t enough free space (%1$s more is needed).</string>
+    <string name="no_memory">There isn’t enough memory</string>
+    <string name="cant_make_folder">Couldn’t make the folder: %1$s</string>
+    <string name="cant_rename_folder">Couldn’t rename the folder</string>
+    <string name="cant_write">Couldn’t write the file: %1$s</string>
+    <string name="not_an_archive">It’s damaged, or isn’t a ZIP, 7z, RAR or self-extracting exe file</string>
+    <string name="has_password">Files with a password aren’t supported</string>
+    <string name="in_parts">Files that were split into several parts aren’t supported</string>
+    <string name="unknown_compression">This kind of compression isn’t supported (%1$s)</string>
+    <string name="damaged">The file is damaged</string>
+    <string name="damaged_detail">The file is damaged (%1$s)</string>
+    <string name="empty_archive">There’s nothing in it</string>
+
+    <!-- About this app -->
+    <string name="check_for_update">Check for a new version</string>
+    <string name="check_for_update_detail">Opens the download page in the browser. You can install a new version over this one (your games and saves stay)</string>
+    <string name="source_code">Source code</string>
+    <string name="source_code_detail">Opens the page of this app in the browser</string>
+    <string name="licences">Licences</string>
+    <string name="licences_detail">The full licences of this app and of the parts it’s made with</string>
+    <string name="about_text">An app for playing Windows games made with GameMaker 8, 8.2 and GameMaker: Studio 1.4 on Android. It has no games in it: please get the games you want to play from where their authors offer them.\n\nThis is an unofficial app, which has nothing to do with the makers of GameMaker. It doesn’t connect to the internet.\n\nIt’s free software based on OpenGMK, under version 2 of the GNU General Public License. Everyone may use, change and share it, but there’s no warranty of any kind.</string>
+    <!-- %1$s: the address of a page -->
+    <string name="no_browser">There’s no browser: %1$s</string>
+
+    <!-- Transferring data to another device -->
+    <string name="transfer_text">Puts your saves, tags, button layouts and so on into one file, which you can take to another device.</string>
+    <string name="export_saves">Export saves and settings</string>
+    <string name="export_saves_detail">Makes a small file, without the games themselves</string>
+    <string name="export_everything">Export the games too</string>
+    <string name="export_everything_detail">Takes the whole list to a new device, just as it is</string>
+    <string name="import_file">Import a file</string>
+    <string name="import_file_detail">Pick a file that you exported with one of the two above</string>
+    <string name="checking_export">Checking what there is to export</string>
+    <string name="exporting">Exporting</string>
+    <string name="stop_exporting">Stop exporting</string>
+    <string name="exported">Exported</string>
+    <string name="cant_export">Couldn’t export</string>
+    <!-- %1$d: how many games, %2$s: how large they are -->
+    <plurals name="export_everything_games">
+        <item quantity="one">%1$d game (%2$s), its saves, and settings such as tags and the clock go into one file.</item>
+        <item quantity="other">%1$d games (%2$s), their saves, and settings such as tags and the clock go into one file.</item>
+    </plurals>
+    <string name="export_everything_notes">This takes a while. Please keep the app open until it’s done.\n\nThis is for moving from one device of yours to another. The games belong to their authors, so please don’t give the file to anyone else.</string>
+    <!-- %1$d: how many games, %2$s: how large their saves are -->
+    <plurals name="export_saves_games">
+        <item quantity="one">Exports the saves of %1$d game (%2$s), and settings such as tags and the clock.</item>
+        <item quantity="other">Exports the saves of %1$d games (%2$s), and settings such as tags and the clock.</item>
+    </plurals>
+    <string name="export_settings_only">No game has saves yet. Only settings such as tags and the clock are exported.</string>
+    <string name="export_saves_notes">The games themselves aren’t in the file. On the new device, please add your games first, and then import this file.</string>
+    <string name="choose_place">Choose where to save</string>
+    <!-- Names of files. %1$s: a date such as 2026-12-31. Without / \ : * ? " < > | -->
+    <string name="file_of_everything">IWannaOpen games and saves %1$s.zip</string>
+    <string name="file_of_saves">IWannaOpen saves %1$s.zip</string>
+    <!-- %1$s: the name of the game, %2$s: the date -->
+    <string name="file_of_game_saves">%1$s saves %2$s.zip</string>
+
+    <!-- Importing what was exported -->
+    <string name="checking_file">Checking the file</string>
+    <string name="importing">Importing</string>
+    <string name="stop_importing">Stop importing</string>
+    <string name="imported">Imported</string>
+    <string name="cant_import">Couldn’t import</string>
+    <string name="not_our_file">This isn’t a file that was exported with this app.\n\nTo add a game, for example from a ZIP file, use “Add a game”.</string>
+    <string name="newer_version">This file was exported with a newer version of the app. Please update this app first, and then import the file.</string>
+    <string name="missing_end">The end of the file is missing (%1$s). Please export it again.</string>
+    <string name="import_title">Import data</string>
+    <string name="import_button">Import</string>
+    <!-- %1$s: date and time -->
+    <string name="exported_on">Exported on %1$s.</string>
+    <!-- %1$d: how many games, %2$s: how large they are, %3$s: their names -->
+    <string name="import_new_games">■ Games to add: %1$d (%2$s)\n%3$s</string>
+    <string name="import_saves_for">■ Games that get their saves: %1$d\n%2$s</string>
+    <string name="import_missing">■ Games that aren’t on this device (or are another version here): %1$d\n%2$s\nIf you add these games and then import this file again, they get their saves too. If only the version differs, touch and hold the game, and pick this file with “Saves” → “Import”.</string>
+    <string name="import_differing">■ Games whose saves on this device differ from those in the file: %1$d</string>
+    <!-- %1$s: names of games -->
+    <string name="newer_in_file">Newer in the file: %1$s</string>
+    <string name="newer_here">Newer on this device: %1$s</string>
+    <string name="use_newer">Use the newer ones</string>
+    <string name="use_file">Use the ones in the file</string>
+    <string name="use_here">Keep the ones on this device</string>
+    <string name="import_nothing_new">The saves on this device are the same as those in the file.</string>
+    <string name="import_settings">Also import how the list is sorted, the clock, the button layout for all games and the controller’s keys</string>
+    <!-- %1$s: names of games, %2$d: how many more there are -->
+    <string name="and_more">%1$s and %2$d more</string>
+    <plurals name="games_added">
+        <item quantity="one">%1$d game was added.</item>
+        <item quantity="other">%1$d games were added.</item>
+    </plurals>
+    <plurals name="saves_imported">
+        <item quantity="one">The saves of %1$d game were imported.</item>
+        <item quantity="other">The saves of %1$d games were imported.</item>
+    </plurals>
+    <!-- %1$d: how many games -->
+    <string name="saves_replaced">The saves that were replaced (games: %1$d) can be brought back: touch and hold the game, and pick “Saves”.</string>
+    <string name="settings_imported">Tags and other settings were imported.</string>
+
+    <!-- The saves of one game -->
+    <string name="checking_saves">Checking the saves</string>
+    <string name="cant_read_saves">Couldn’t read the saves</string>
+    <!-- %1$s: the name of the game -->
+    <string name="saves_of">Saves: %1$s</string>
+    <string name="no_saves">This game has no saves yet.</string>
+    <!-- %1$d: how many, %2$s: how large they are, %3$s: date and time -->
+    <string name="save_files">Files: %1$d (%2$s)\nLast saved: %3$s</string>
+    <!-- Values that the game keeps in the registry, as in Windows -->
+    <string name="registry_values">Values in the registry: %1$d</string>
+    <string name="export_button">Export</string>
+    <string name="export_game_detail">Makes one file, to import on another device or to keep as a backup</string>
+    <string name="import_game_detail">Pick a file that you exported with this app, or files that the game saved on Windows (as many as you like)</string>
+    <!-- Going back to the saves from before the last import. %1$s: when that was -->
+    <string name="undo_import">Undo the import</string>
+    <string name="undo_import_detail">Goes back to the saves from before the import on %1$s</string>
+    <string name="undo_import_confirm">Go back to the saves of “%1$s” from before the import on %2$s?\n\nThe current saves are kept, so you can undo this too.</string>
+    <!-- Undoing that. %1$s: when the player went back -->
+    <string name="redo_import">Undo going back</string>
+    <string name="redo_import_detail">Returns to the saves from before you went back on %1$s</string>
+    <string name="redo_import_confirm">Return to the saves of “%1$s” from before you went back on %2$s?\n\nThe current saves are kept, so you can undo this too.</string>
+    <string name="go_back">Go back</string>
+    <string name="going_back">Going back to the earlier saves</string>
+    <string name="went_back">The earlier saves are back</string>
+    <string name="cant_go_back">Couldn’t go back</string>
+    <string name="cant_keep_saves">Couldn’t keep a copy of the current saves</string>
+    <string name="cant_read_kept_saves">Couldn’t read the saves that were kept</string>
+    <string name="game_not_found">The game wasn’t found</string>
+    <string name="current_saves_kept">The current saves are kept: you can go back to them later with “Undo the import”.</string>
+    <string name="no_saves_in_file">There are no saves for “%1$s” in this file.</string>
+    <!-- %1$s: the name of the game in the file -->
+    <string name="other_exe">Careful: the saves in this file are from “%1$s”, whose exe is a different one. It may be another game, or another version.</string>
+    <!-- %1$s: date and time, %2$d: how many files -->
+    <string name="saves_in_file">In the file: last saved on %1$s (files: %2$d)</string>
+    <string name="saves_in_file_exported">In the file: what was exported on %1$s</string>
+    <string name="saves_here">On this device: last saved on %1$s</string>
+    <string name="import_saves_title">Import saves</string>
+    <string name="imported_saves">The saves were imported</string>
+    <!-- Files that a game saved on Windows. %1$s: the name of the game, followed by a list of the files -->
+    <string name="loose_files">These files go into the folder of “%1$s”:</string>
+    <string name="loose_replaces">• %1$s (replaces the current one)</string>
+    <string name="loose_new">• %1$s (new)</string>
+    <!-- %1$s: names of files -->
+    <string name="loose_refused">These files don’t look like saves, so they’re left out:\n%1$s\n(If your saves are in a ZIP file or the like, please unpack them first.)</string>
+
+    <!-- Bug reports -->
+    <string name="reports_of">Bug reports: %1$s</string>
+    <string name="report_of_error">(when it stopped with an error)</string>
+    <string name="no_note">(no note)</string>
+    <!-- %1$s: how large it is -->
+    <string name="report_contents">It has pictures, sound, the keys you pressed, your saves and more in it (%1$s). It doesn’t leave this device unless you export it.</string>
+    <string name="write_note">Write a note</string>
+    <string name="note_hint">What was wrong</string>
+    <!-- %1$s: when the report was made -->
+    <string name="note_of">Note: %1$s</string>
+    <string name="cant_save_note">Couldn’t save the note</string>
+    <string name="delete_report">Delete the bug report of %1$s?</string>
+    <string name="export_report">Export the bug report</string>
+    <string name="export_public">Export for everyone to see</string>
+    <string name="export_public_detail">For places that everyone can see, such as an issue on GitHub. The pictures, sounds and texts of the game are left out. In it are the keys you pressed and what you typed, your saves, your note, and facts about the app and the device</string>
+    <string name="export_full">Export the full report</string>
+    <string name="export_full_detail">Has pictures, sound and the values inside the game, too. The art and sounds of a game belong to its author, so please only hand this to someone directly, and don’t put it where everyone can see it</string>
+    <string name="open_report_page">Open the page for reports</string>
+    <string name="open_report_page_detail">Attach the file that you exported for everyone to see to the page that opens in the browser. What’s on that page is public</string>
+    <string name="exported_public">The bug report for everyone to see was exported</string>
+    <string name="exported_report">The bug report was exported</string>
+    <string name="cant_export_because">Couldn’t export: %1$s</string>
+
+    <!-- While a game is played, and its menu -->
+    <string name="back_again">Go back once more to open the menu</string>
+    <string name="paused">Paused</string>
+    <string name="back_to_game">Back to the game</string>
+    <string name="press_key">Press a key</string>
+    <string name="edit_buttons">Edit the buttons</string>
+    <string name="controller">Controller</string>
+    <string name="zoom">Zoom</string>
+    <string name="clock">Clock</string>
+    <string name="save_report">Save a bug report</string>
+    <string name="quit_game">Quit the game</string>
+    <string name="game_stopped">The game stopped</string>
+    <string name="cant_run_game">Couldn’t run the game</string>
+    <string name="report_was_saved">A bug report was saved (touch and hold this game in the list of games to see it).</string>
+    <string name="saving_report">Saving a bug report…</string>
+    <string name="report_saved">Bug report saved</string>
+    <string name="cant_save_report">Couldn’t save the bug report: %1$s</string>
+    <string name="note_title">A note about what was wrong</string>
+    <string name="note_example">Example: the boss looks strange</string>
+    <string name="note_saved">Note saved</string>
+    <!-- The buttons of messages that come from Windows -->
+    <string name="windows_abort">Abort</string>
+    <string name="windows_retry">Retry</string>
+    <string name="windows_ignore">Ignore</string>
+    <string name="windows_try_again">Try again</string>
+    <string name="windows_continue">Continue</string>
+
+    <!-- Where the clock is -->
+    <string name="clock_hidden">Don’t show it</string>
+    <string name="top_right">Top right</string>
+    <string name="top_left">Top left</string>
+    <string name="top_centre">Top centre</string>
+    <string name="bottom_right">Bottom right</string>
+    <string name="bottom_left">Bottom left</string>
+
+    <!-- Zooming into the game's picture. The two buttons are in a row with "Cancel" and "Done" -->
+    <string name="zoom_hint">Pinch with two fingers to zoom, drag with one to move</string>
+    <string name="zoom_reset">Reset</string>
+    <string name="zoom_fill">Fill the screen</string>
+
+    <!-- Editing the buttons on the screen. The first four are in a row with "Cancel" and "Done", so they should be short -->
+    <string name="add_button">+ Add a button</string>
+    <string name="built_in_layout">Default layout</string>
+    <string name="for_all_games">Save for: all games</string>
+    <string name="for_this_game">Save for: this game</string>
+    <string name="edit_hint_move">Drag to move, pinch to resize</string>
+    <string name="edit_hint_tap">Tap to change the key or remove the button</string>
+    <string name="key_for_new_button">Key for the new button</string>
+    <string name="button_settings">Button</string>
+    <!-- %1$s: the name of a key, or "Open the list of keys" -->
+    <string name="key_is">Key: %1$s (tap to change)</string>
+    <string name="size">Size</string>
+    <string name="remove_button">Remove this button</string>
+    <string name="pick_key">Pick a key</string>
+    <string name="cant_save_layout">Couldn’t save the button layout</string>
+
+    <!-- Lists of keys. The first two are on the round buttons on the screen, so they should be very short -->
+    <string name="keys_button">Keys</string>
+    <string name="report_button">Report</string>
+    <string name="key_list">List of keys</string>
+    <string name="bug_report">Bug report</string>
+    <string name="open_key_list">Open the list of keys</string>
+    <!-- Keeps the list of keys open after a key -->
+    <string name="keep_open">Keep open</string>
+    <!-- %1$s: the name of a key -->
+    <string name="key_pressed">Pressed %1$s</string>
+
+    <!-- Game controllers -->
+    <string name="pad_first_time">What the buttons do, and what to do if they’re slow, is under “Controller” in the menu (go back twice)</string>
+    <string name="pad_no_key">“%1$s” has no key (you can choose one under “Controller” in the menu)</string>
+    <string name="pad_connected">Connected: %1$s</string>
+    <string name="pad_not_connected">No controller is connected. Please connect one to the phone by USB or Bluetooth.</string>
+    <string name="pad_how">Press a button to light up its row. Tap a row to change which key it sends.</string>
+    <string name="pad_reset">Reset the keys</string>
+    <string name="pad_key_for">Key for “%1$s”</string>
+    <string name="pad_no_key_short">None</string>
+    <string name="cant_save_keys">Couldn’t save the keys</string>
+    <!-- Keys, and what they do in most games of this kind -->
+    <string name="key_shift">Shift (jump)</string>
+    <string name="key_z">Z (shoot)</string>
+    <string name="key_r">R (try again)</string>
+    <string name="key_f2">F2 (title screen)</string>
+    <string name="key_enter">Enter (confirm)</string>
+    <!-- What's written on the buttons of controllers. %1$s: an arrow -->
+    <string name="pad_arrow">D-pad, left stick %1$s</string>
+    <string name="pad_left_stick">Pressing the left stick</string>
+    <string name="pad_right_stick">Pressing the right stick</string>
+    <string name="pad_button">Button %1$d</string>
+    <string name="pad_capture">Capture</string>
+    <string name="pad_touchpad">Touchpad</string>
+    <string name="pad_view">View</string>
+    <string name="pad_menu">Menu</string>
+    <!-- A button, and where it is among the four on the right -->
+    <string name="pad_name_and_place">%1$s (%2$s)</string>
+    <string name="pad_bottom">bottom</string>
+    <string name="pad_right">right</string>
+    <string name="pad_left">left</string>
+    <string name="pad_top">top</string>
+
+    <!-- Controllers that are slow over Bluetooth. “Nearby devices” is the name of the permission in Android, and the names
+         in searches_text are those in the phone's settings -->
+    <string name="awake">Reduce Bluetooth delay</string>
+    <string name="awake_text">To save battery, Android often lets Bluetooth rest. With some controllers, it rests for up to half a second, and a button pressed meanwhile arrives late.\n\nWith this on, the app keeps asking the controller something small while you play, so that it can’t rest. This uses a little more battery on the phone and the controller.\n\nAndroid will ask for the “Nearby devices” permission next. It’s only used for asking the controller, never to look for other devices or to find out where you are.</string>
+    <string name="turn_on">Turn on</string>
+    <string name="awake_needs_permission">This can’t be turned on without the “Nearby devices” permission. You can give it in the phone’s settings, under “Permissions” of this app.</string>
+    <string name="awake_off">Turn this on if buttons are slow</string>
+    <string name="awake_no_permission">Not working, as the “Nearby devices” permission is missing</string>
+    <string name="awake_working">Working. If a button is still slow now and then, tap here</string>
+    <string name="awake_trying">Asking the controller…</string>
+    <string name="awake_failed">This controller doesn’t answer, so this doesn’t work with it</string>
+    <string name="awake_idle">On. No controller that needs this is connected right now</string>
+    <string name="searches_title">If buttons are still slow now and then</string>
+    <string name="searches_text">While the phone looks for earphones and the like nearby, the controller’s signals have to wait. The app can’t stop that, but if you turn it off in the phone’s settings, there’s even less delay.\n\nSettings → your profile at the top → All services → Devices → turn off “Scan for nearby devices”\n\nIf you can’t find it, search the settings for “nearby”. The names and places may differ from phone to phone.\n\nWith this off, the phone no longer offers to pair new earphones and the like when they’re close.</string>
+</resources>

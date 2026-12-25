@@ -1,0 +1,12 @@
+name: 要望 / Request
+description: 動いてほしいゲーム、ほしい機能 / A game that should run, or a feature
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: してほしいこと / What you'd like
+      description: |
+        ゲームのことなら、名前と、作者の配布ページを書いてください。ゲームのファイルや画面写真は付けないでください（作者のものなので）。
+        For a game, give its name and its author's page. Please don't attach game files or screenshots, as they belong to the author.
+    validations:
+      required: true
